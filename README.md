@@ -50,7 +50,7 @@ The requests then carry the `CF-Access-Client-Id` and `CF-Access-Client-Secret` 
 The FreeScout API key gives access to everything, so the plugin limits what a WordPress user can do:
 
 - The abilities require the `use_freescout_mcp` capability. Users with `manage_options` (administrators) have it; grant it to other roles or users with a role editor.
-- The abilities act as the **FreeScout user with the same email address** as the WordPress user. Without a matching active FreeScout user, every ability is refused.
+- The abilities act as the **FreeScout user with the same email address** as the WordPress user. When the email addresses differ, an administrator sets the **FreeScout email address** on the profile of the WordPress user. Other users can't change it, so they can't act as another FreeScout user. Without a matching active FreeScout user, every ability is refused.
 - Conversations are limited to the **mailboxes this FreeScout user can access** (`GET /api/mailboxes?userId=…`). Conversations in other mailboxes return 404. Customers are not bound to a mailbox in FreeScout, so all customers are available.
 - Notes, replies and changes are made as this FreeScout user (`user` / `byUser`), so FreeScout shows who did what.
 - The FreeScout user and mailboxes are cached for 5 minutes per WordPress user.

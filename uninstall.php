@@ -31,4 +31,5 @@ delete_option( 'solvebeam_freescout_api_key' );
 delete_option( 'solvebeam_freescout_cf_access_client_id' );
 delete_option( 'solvebeam_freescout_cf_access_client_secret' );
 delete_option( 'solvebeam_freescout_ai_tag' );
+delete_metadata( 'user', 0, 'solvebeam_freescout_email', '', true );
 delete_option( 'solvebeam_freescout_ai_log_db_version' );

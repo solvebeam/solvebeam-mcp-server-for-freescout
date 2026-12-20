@@ -112,7 +112,7 @@ final class Context {
 
 		$wp_user = \wp_get_current_user();
 
-		$email = (string) $wp_user->user_email;
+		$email = UserProfile::get_email( $wp_user );
 
 		if ( '' === $email ) {
 			return self::forbidden( \__( 'The current WordPress user has no email address to find the FreeScout user with.', 'solvebeam-mcp-server-for-freescout' ) );
@@ -142,7 +142,7 @@ final class Context {
 			return self::forbidden(
 				\sprintf(
 					/* translators: %s: email address */
-					\__( 'There is no FreeScout user with the email address %s of the current WordPress user.', 'solvebeam-mcp-server-for-freescout' ),
+					\__( 'There is no FreeScout user with the email address %s of the current WordPress user. An administrator can set the FreeScout email address on the profile of the WordPress user.', 'solvebeam-mcp-server-for-freescout' ),
 					$email
 				)
 			);

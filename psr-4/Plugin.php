@@ -58,6 +58,7 @@ final class Plugin {
 		( new CustomersAbilities() )->setup();
 		( new HelpDeskAbilities() )->setup();
 		( new AiLog() )->setup();
+		( new UserProfile() )->setup();
 
 		if ( \is_admin() ) {
 			new AdminPage( $this );
