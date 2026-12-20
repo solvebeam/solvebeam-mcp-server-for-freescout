@@ -1,0 +1,28 @@
+{
+	"name": "@solvebeam/solvebeam-mcp-server-for-freescout",
+	"version": "1.0.0",
+	"description": "Model Context Protocol (MCP) server that exposes FreeScout help desk abilities as MCP tools.",
+	"author": "SolveBeam",
+	"license": "GPL-2.0-or-later",
+	"keywords": [
+		"freescout",
+		"mcp"
+	],
+	"homepage": "https://github.com/solvebeam/solvebeam-mcp-server-for-freescout#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/solvebeam/solvebeam-mcp-server-for-freescout.git"
+	},
+	"bugs": {
+		"url": "https://github.com/solvebeam/solvebeam-mcp-server-for-freescout/issues"
+	},
+	"dependencies": {},
+	"devDependencies": {
+		"@wordpress/env": "^11.15.0",
+		"@wordpress/scripts": "^35.0.0"
+	},
+	"prettier": "@wordpress/prettier-config",
+	"scripts": {
+		"lint:pkg-json": "wp-scripts lint-pkg-json"
+	}
+}

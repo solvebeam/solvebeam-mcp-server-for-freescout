@@ -1,0 +1,11 @@
+parameters:
+    level: max
+    paths:
+        - psr-4/
+        - solvebeam-mcp-server-for-freescout.php
+        - uninstall.php
+    ignoreErrors:
+        # Queries interpolate the custom table name, values always go through placeholders.
+        -
+            identifier: argument.type
+            message: '#^Parameter \#1 \$query of method wpdb::prepare\(\) expects literal-string, .+ given\.$#'

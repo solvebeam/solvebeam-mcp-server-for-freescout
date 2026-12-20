@@ -1,0 +1,19 @@
+{
+	"core": null,
+	"config": {
+		"SAVEQUERIES": true,
+		"WP_DEBUG_LOG": true,
+		"WPLANG": "nl_NL"
+	},
+	"phpVersion": "8.3",
+	"plugins": [
+		"solvebeam/solvebeam-quick-login-for-wp-env",
+		"https://downloads.wordpress.org/plugin/plugin-check.zip",
+		"https://downloads.wordpress.org/plugin/query-monitor.zip"
+	],
+	"mappings": {
+		"wp-content/plugins/solvebeam-mcp-server-for-freescout-dev": "./",
+		"wp-content/plugins/solvebeam-mcp-server-for-freescout": "./build/solvebeam-mcp-server-for-freescout/"
+	},
+	"testsEnvironment": false
+}

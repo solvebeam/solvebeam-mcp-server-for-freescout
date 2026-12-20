@@ -1,0 +1,88 @@
+{
+	"name": "solvebeam/solvebeam-mcp-server-for-freescout",
+	"description": "Model Context Protocol (MCP) server that exposes FreeScout help desk abilities as MCP tools, through the WordPress Abilities API and MCP Adapter.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"autoload": {
+		"psr-4": {
+			"SolveBeam\\FreeScoutMcpServer\\": "psr-4/"
+		}
+	},
+	"authors": [
+		{
+			"name": "SolveBeam",
+			"email": "info@solvebeam.com",
+			"homepage": "https://www.solvebeam.com/",
+			"role": "Developer"
+		},
+		{
+			"name": "Remco Tolsma",
+			"email": "info@remcotolsma.nl",
+			"homepage": "https://www.remcotolsma.nl/",
+			"role": "Developer"
+		}
+	],
+	"config": {
+		"allow-plugins": {
+			"automattic/jetpack-autoloader": true,
+			"composer/installers": true,
+			"dealerdirect/phpcodesniffer-composer-installer": true,
+			"phpstan/extension-installer": true
+		},
+		"platform": {
+			"php": "8.3"
+		},
+		"platform-check": false,
+		"sort-packages": true
+	},
+	"require": {
+		"php": "^8.3",
+		"automattic/jetpack-autoloader": "^5.0 || ^6.0",
+		"composer/installers": "^2.3",
+		"wordpress/mcp-adapter": "^0.6.1"
+	},
+	"require-dev": {
+		"phpstan/extension-installer": "^1.4",
+		"phpstan/phpstan": "^2.3",
+		"pronamic/wp-coding-standards": "^2.5",
+		"rector/rector": "^2.8",
+		"roots/wordpress-no-content": "^7.1",
+		"szepeviktor/phpstan-wordpress": "^2.0",
+		"wp-cli/dist-archive-command": "*",
+		"wp-cli/wp-cli-bundle": "*"
+	},
+	"extra": {
+		"installer-paths": {
+			"packages/{$vendor}/{$name}": [
+				"vendor:pronamic",
+				"vendor:solvebeam",
+				"vendor:wp-pay",
+				"woocommerce/action-scheduler"
+			],
+			"vendor/{$vendor}/{$name}": [
+				"wordpress/mcp-adapter"
+			]
+		},
+		"wp-slug": "solvebeam-mcp-server-for-freescout"
+	},
+	"scripts": {
+		"build": [
+			"rm -rf ./build/stage-1",
+			"rsync --recursive --verbose --exclude-from=.distignore --exclude=/vendor/ ./ ./build/stage-1/",
+			"composer install --no-dev --prefer-dist --optimize-autoloader --working-dir=./build/stage-1/",
+			"rsync --recursive --delete --delete-excluded --verbose --exclude-from=.distignore ./build/stage-1/ ./build/solvebeam-mcp-server-for-freescout/",
+			"vendor/bin/wp i18n make-pot ./build/solvebeam-mcp-server-for-freescout/ --slug=solvebeam-mcp-server-for-freescout",
+			"vendor/bin/wp i18n make-mo ./build/solvebeam-mcp-server-for-freescout/languages/",
+			"vendor/bin/wp dist-archive ./build/solvebeam-mcp-server-for-freescout/ --plugin-dirname=solvebeam-mcp-server-for-freescout --force"
+		],
+		"dist-archive": "wp dist-archive . --plugin-dirname=solvebeam-mcp-server-for-freescout",
+		"make-pot": [
+			"@build",
+			"rsync --recursive --delete --verbose ./build/solvebeam-mcp-server-for-freescout/languages/ ./languages/",
+			"vendor/bin/wp i18n update-po ./languages/solvebeam-mcp-server-for-freescout.pot"
+		],
+		"phpcs": "vendor/bin/phpcs",
+		"phpcbf": "vendor/bin/phpcbf",
+		"phpstan": "vendor/bin/phpstan analyse --memory-limit=-1"
+	}
+}
