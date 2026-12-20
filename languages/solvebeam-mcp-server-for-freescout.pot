@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-20T18:54:37+00:00\n"
+"POT-Creation-Date: 2026-12-20T19:08:33+00:00\n"
 "Project-Id-Version: SolveBeam MCP Server for FreeScout 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/solvebeam-mcp-server-for-freescout\n"
 "X-Domain: solvebeam-mcp-server-for-freescout\n"
@@ -59,88 +59,104 @@ msgstr ""
 msgid "API key"
 msgstr ""
 
-#: psr-4/AdminPage.php:139
+#: psr-4/AdminPage.php:149
+msgid "Cloudflare Access"
+msgstr ""
+
+#: psr-4/AdminPage.php:152
+msgid "Only needed when FreeScout is behind Cloudflare Access. Create a service token in Cloudflare Zero Trust and allow it in an Access application for the /api/ path of FreeScout. The requests to the FreeScout API then carry the headers of the service token."
+msgstr ""
+
+#: psr-4/AdminPage.php:160
+msgid "Client ID"
+msgstr ""
+
+#: psr-4/AdminPage.php:171
+msgid "Client Secret"
+msgstr ""
+
+#: psr-4/AdminPage.php:192
 msgid "AI attribution"
 msgstr ""
 
-#: psr-4/AdminPage.php:142
+#: psr-4/AdminPage.php:195
 msgid "Tools that change something require the AI provider and model. They are shown below internal notes and stored in the AI log, never added to replies to customers."
 msgstr ""
 
-#: psr-4/AdminPage.php:150
+#: psr-4/AdminPage.php:203
 msgid "Tag"
 msgstr ""
 
-#: psr-4/AdminPage.php:155
+#: psr-4/AdminPage.php:208
 msgid "Add the ai tag to conversations changed through AI."
 msgstr ""
 
-#: psr-4/AdminPage.php:159
+#: psr-4/AdminPage.php:212
 msgid "Requires the Tags module in FreeScout. Every agent sees the tag."
 msgstr ""
 
 #. translators: %s: constant name
-#: psr-4/AdminPage.php:212
+#: psr-4/AdminPage.php:266
 #, php-format
 msgid "Defined with the %s constant in wp-config.php."
 msgstr ""
 
-#: psr-4/AdminPage.php:218
-msgid "Leave empty to keep the current API key."
+#: psr-4/AdminPage.php:272
+msgid "Leave empty to keep the current value."
 msgstr ""
 
-#: psr-4/AdminPage.php:239
-#: psr-4/AdminPage.php:307
+#: psr-4/AdminPage.php:293
+#: psr-4/AdminPage.php:361
 msgid "Settings"
 msgstr ""
 
-#: psr-4/AdminPage.php:254
+#: psr-4/AdminPage.php:308
 msgid "Enter the FreeScout URL and API key."
 msgstr ""
 
 #. translators: 1: FreeScout user name, 2: email address, 3: number of mailboxes
-#: psr-4/AdminPage.php:283
+#: psr-4/AdminPage.php:337
 #, php-format
 msgid "Connected. You act as FreeScout user %1$s (%2$s) with access to %3$d mailbox."
 msgid_plural "Connected. You act as FreeScout user %1$s (%2$s) with access to %3$d mailboxes."
 msgstr[0] ""
 msgstr[1] ""
 
-#: psr-4/AdminPage.php:308
+#: psr-4/AdminPage.php:362
 msgid "AI log"
 msgstr ""
 
-#: psr-4/AdminPage.php:354
+#: psr-4/AdminPage.php:408
 msgid "Changes made in FreeScout through the MCP server, with the AI provider and model. The texts of notes and replies are in FreeScout."
 msgstr ""
 
 #. translators: %d: conversation ID
-#: psr-4/AdminPage.php:363
+#: psr-4/AdminPage.php:417
 #, php-format
 msgid "Showing conversation %d."
 msgstr ""
 
-#: psr-4/AdminPage.php:368
+#: psr-4/AdminPage.php:422
 msgid "Show all"
 msgstr ""
 
-#: psr-4/AdminPage.php:398
+#: psr-4/AdminPage.php:452
 msgid "Status"
 msgstr ""
 
-#: psr-4/AdminPage.php:402
+#: psr-4/AdminPage.php:456
 msgid "MCP server"
 msgstr ""
 
-#: psr-4/AdminPage.php:405
+#: psr-4/AdminPage.php:459
 msgid "Connect an AI assistant, such as Claude, ChatGPT or Cursor, to FreeScout through the Model Context Protocol (MCP). The tools act as the FreeScout user with the same email address as the WordPress user, and only see the mailboxes of that user."
 msgstr ""
 
-#: psr-4/AdminPage.php:414
+#: psr-4/AdminPage.php:468
 msgid "Copy URL"
 msgstr ""
 
-#: psr-4/AdminPage.php:418
+#: psr-4/AdminPage.php:472
 msgid "Tools"
 msgstr ""
 

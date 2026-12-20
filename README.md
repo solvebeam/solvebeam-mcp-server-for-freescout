@@ -30,6 +30,21 @@ define( 'SOLVEBEAM_FREESCOUT_URL', 'https://freescout.example.com' );
 define( 'SOLVEBEAM_FREESCOUT_API_KEY', '…' );
 ```
 
+### Cloudflare Access
+
+When FreeScout is behind [Cloudflare Access](https://developers.cloudflare.com/cloudflare-one/policies/access/), the API requests from WordPress need a [service token](https://developers.cloudflare.com/cloudflare-one/identity/service-tokens/):
+
+1. Create a service token in Cloudflare Zero Trust under **Access controls → Service credentials**.
+2. Add an Access application for the `/api/` path of FreeScout (for example `freescout.example.com/api/`) with a policy that has the **Service Auth** action and includes the service token.
+3. Enter the Client ID and Client Secret under **Cloudflare Access** on the settings page, or define them in `wp-config.php`:
+
+```php
+define( 'SOLVEBEAM_FREESCOUT_CF_ACCESS_CLIENT_ID', '….access' );
+define( 'SOLVEBEAM_FREESCOUT_CF_ACCESS_CLIENT_SECRET', '…' );
+```
+
+The requests then carry the `CF-Access-Client-Id` and `CF-Access-Client-Secret` headers, and FreeScout still checks the API key.
+
 ## Access
 
 The FreeScout API key gives access to everything, so the plugin limits what a WordPress user can do:

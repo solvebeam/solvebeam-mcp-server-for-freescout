@@ -28,5 +28,7 @@ $wpdb->query( "DROP TABLE IF EXISTS {$wpdb->prefix}solvebeam_freescout_ai_log" )
 
 delete_option( 'solvebeam_freescout_url' );
 delete_option( 'solvebeam_freescout_api_key' );
+delete_option( 'solvebeam_freescout_cf_access_client_id' );
+delete_option( 'solvebeam_freescout_cf_access_client_secret' );
 delete_option( 'solvebeam_freescout_ai_tag' );
 delete_option( 'solvebeam_freescout_ai_log_db_version' );

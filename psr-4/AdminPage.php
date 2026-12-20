@@ -86,7 +86,7 @@ final class AdminPage {
 			'solvebeam_freescout_api_key',
 			[
 				'type'              => 'string',
-				'sanitize_callback' => $this->sanitize_api_key( ... ),
+				'sanitize_callback' => fn( mixed $value ): string => $this->sanitize_secret( 'solvebeam_freescout_api_key', $value ),
 				'default'           => '',
 			]
 		);
@@ -122,6 +122,59 @@ final class AdminPage {
 			'solvebeam_freescout_mcp_server',
 			'solvebeam_freescout_mcp_server_connection',
 			[ 'label_for' => 'solvebeam_freescout_api_key' ]
+		);
+
+		\register_setting(
+			'solvebeam_freescout_mcp_server',
+			'solvebeam_freescout_cf_access_client_id',
+			[
+				'type'              => 'string',
+				'sanitize_callback' => static fn( mixed $value ): string => \sanitize_text_field( Format::string( $value ) ),
+				'default'           => '',
+			]
+		);
+
+		\register_setting(
+			'solvebeam_freescout_mcp_server',
+			'solvebeam_freescout_cf_access_client_secret',
+			[
+				'type'              => 'string',
+				'sanitize_callback' => fn( mixed $value ): string => $this->sanitize_secret( 'solvebeam_freescout_cf_access_client_secret', $value ),
+				'default'           => '',
+			]
+		);
+
+		\add_settings_section(
+			'solvebeam_freescout_mcp_server_cf_access',
+			\__( 'Cloudflare Access', 'solvebeam-mcp-server-for-freescout' ),
+			static function (): void {
+				echo '<p>';
+				\esc_html_e( 'Only needed when FreeScout is behind Cloudflare Access. Create a service token in Cloudflare Zero Trust and allow it in an Access application for the /api/ path of FreeScout. The requests to the FreeScout API then carry the headers of the service token.', 'solvebeam-mcp-server-for-freescout' );
+				echo '</p>';
+			},
+			'solvebeam_freescout_mcp_server'
+		);
+
+		\add_settings_field(
+			'solvebeam_freescout_cf_access_client_id',
+			\__( 'Client ID', 'solvebeam-mcp-server-for-freescout' ),
+			function (): void {
+				$this->render_field( 'solvebeam_freescout_cf_access_client_id', 'SOLVEBEAM_FREESCOUT_CF_ACCESS_CLIENT_ID', 'text', Settings::get_cf_access_client_id() );
+			},
+			'solvebeam_freescout_mcp_server',
+			'solvebeam_freescout_mcp_server_cf_access',
+			[ 'label_for' => 'solvebeam_freescout_cf_access_client_id' ]
+		);
+
+		\add_settings_field(
+			'solvebeam_freescout_cf_access_client_secret',
+			\__( 'Client Secret', 'solvebeam-mcp-server-for-freescout' ),
+			function (): void {
+				$this->render_field( 'solvebeam_freescout_cf_access_client_secret', 'SOLVEBEAM_FREESCOUT_CF_ACCESS_CLIENT_SECRET', 'password', '' );
+			},
+			'solvebeam_freescout_mcp_server',
+			'solvebeam_freescout_mcp_server_cf_access',
+			[ 'label_for' => 'solvebeam_freescout_cf_access_client_secret' ]
 		);
 
 		\register_setting(
@@ -166,18 +219,19 @@ final class AdminPage {
 	}
 
 	/**
-	 * Sanitize the API key.
+	 * Sanitize a secret, such as the API key.
 	 *
-	 * The API key is not shown in the form, an empty field keeps the current key.
+	 * Secrets are not shown in the form, an empty field keeps the current value.
 	 *
-	 * @param mixed $value Value.
+	 * @param string $option Option name.
+	 * @param mixed  $value  Value.
 	 * @return string
 	 */
-	private function sanitize_api_key( mixed $value ): string {
+	private function sanitize_secret( string $option, mixed $value ): string {
 		$value = \trim( Format::string( $value ) );
 
 		if ( '' === $value ) {
-			return Format::string( \get_option( 'solvebeam_freescout_api_key', '' ) );
+			return Format::string( \get_option( $option, '' ) );
 		}
 
 		return \sanitize_text_field( $value );
@@ -202,7 +256,7 @@ final class AdminPage {
 			\esc_attr( $name ),
 			\esc_attr( $value ),
 			\disabled( $defined, true, false ),
-			( 'password' === $type && '' !== Settings::get_api_key() ) ? 'placeholder="••••••••"' : ''
+			( 'password' === $type && '' !== Format::string( \get_option( $name, '' ) ) ) ? 'placeholder="••••••••"' : ''
 		);
 
 		if ( $defined ) {
@@ -215,7 +269,7 @@ final class AdminPage {
 			echo '</p>';
 		} elseif ( 'password' === $type ) {
 			echo '<p class="description">';
-			\esc_html_e( 'Leave empty to keep the current API key.', 'solvebeam-mcp-server-for-freescout' );
+			\esc_html_e( 'Leave empty to keep the current value.', 'solvebeam-mcp-server-for-freescout' );
 			echo '</p>';
 		}
 	}

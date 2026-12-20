@@ -11,4 +11,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - MCP server with 18 FreeScout abilities for conversations, customers, mailboxes, folders, users, tags and custom fields.
 - Settings page with the FreeScout URL, API key, connection status and MCP server URL.
+- Cloudflare Access service token for a FreeScout behind Cloudflare Access.
 - AI attribution: required `ai` input on abilities that change something, a line below internal notes, an optional `ai` tag and an AI log in WordPress.

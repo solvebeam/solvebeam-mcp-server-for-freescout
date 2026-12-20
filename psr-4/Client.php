@@ -23,12 +23,14 @@ final class Client {
 	/**
 	 * Construct.
 	 *
-	 * @param string $url     FreeScout URL, for example `https://freescout.example.com`.
-	 * @param string $api_key API key from "Manage > API & Webhooks".
+	 * @param string                $url     FreeScout URL, for example `https://freescout.example.com`.
+	 * @param string                $api_key API key from "Manage → API & Webhooks".
+	 * @param array<string, string> $headers Extra request headers, such as those of a Cloudflare Access service token.
 	 */
 	public function __construct(
 		private readonly string $url,
-		private readonly string $api_key
+		private readonly string $api_key,
+		private readonly array $headers = []
 	) {
 	}
 
@@ -147,10 +149,13 @@ final class Client {
 			'method'  => $method,
 			// phpcs:ignore WordPressVIPMinimum.Performance.RemoteRequestTimeout.timeout_timeout -- Creating a conversation in FreeScout can take a while.
 			'timeout' => 30,
-			'headers' => [
-				'X-FreeScout-API-Key' => $this->api_key,
-				'Accept'              => 'application/json',
-			],
+			'headers' => \array_merge(
+				$this->headers,
+				[
+					'X-FreeScout-API-Key' => $this->api_key,
+					'Accept'              => 'application/json',
+				]
+			),
 		];
 
 		if ( null !== $data ) {

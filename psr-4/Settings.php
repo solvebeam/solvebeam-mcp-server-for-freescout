@@ -15,9 +15,10 @@ namespace SolveBeam\FreeScoutMcpServer;
 /**
  * Settings class
  *
- * The FreeScout URL and API key are stored as options, or defined in
- * `wp-config.php` with the `SOLVEBEAM_FREESCOUT_URL` and
- * `SOLVEBEAM_FREESCOUT_API_KEY` constants, which take precedence.
+ * The FreeScout URL, API key and Cloudflare Access service token are stored
+ * as options, or defined in `wp-config.php` with the `SOLVEBEAM_FREESCOUT_URL`,
+ * `SOLVEBEAM_FREESCOUT_API_KEY`, `SOLVEBEAM_FREESCOUT_CF_ACCESS_CLIENT_ID` and
+ * `SOLVEBEAM_FREESCOUT_CF_ACCESS_CLIENT_SECRET` constants, which take precedence.
  */
 final class Settings {
 	/**
@@ -66,8 +67,30 @@ final class Settings {
 	}
 
 	/**
+	 * Get the Client ID of the Cloudflare Access service token.
+	 *
+	 * @return string
+	 */
+	public static function get_cf_access_client_id(): string {
+		return self::get( 'SOLVEBEAM_FREESCOUT_CF_ACCESS_CLIENT_ID', 'solvebeam_freescout_cf_access_client_id' );
+	}
+
+	/**
+	 * Get the Client Secret of the Cloudflare Access service token.
+	 *
+	 * @return string
+	 */
+	public static function get_cf_access_client_secret(): string {
+		return self::get( 'SOLVEBEAM_FREESCOUT_CF_ACCESS_CLIENT_SECRET', 'solvebeam_freescout_cf_access_client_secret' );
+	}
+
+	/**
 	 * Get the FreeScout API client, or null when FreeScout is not configured.
 	 *
+	 * When FreeScout is behind Cloudflare Access, the requests carry the
+	 * headers of a service token that the Access application allows.
+	 *
+	 * @link https://developers.cloudflare.com/cloudflare-one/identity/service-tokens/
 	 * @return Client|null
 	 */
 	public static function get_client(): ?Client {
@@ -78,6 +101,16 @@ final class Settings {
 			return null;
 		}
 
-		return new Client( $url, $api_key );
+		$headers = [];
+
+		$client_id     = self::get_cf_access_client_id();
+		$client_secret = self::get_cf_access_client_secret();
+
+		if ( '' !== $client_id && '' !== $client_secret ) {
+			$headers['CF-Access-Client-Id']     = $client_id;
+			$headers['CF-Access-Client-Secret'] = $client_secret;
+		}
+
+		return new Client( $url, $api_key, $headers );
 	}
 }
