@@ -15,7 +15,7 @@ namespace SolveBeam\FreeScoutMcpServer;
 /**
  * Admin page class
  *
- * Adds a "Settings > FreeScout MCP Server" page with the FreeScout URL and
+ * Adds a "Settings → FreeScout MCP Server" page with the FreeScout URL and
  * API key, the connection status and the MCP server URL.
  */
 final class AdminPage {
@@ -96,7 +96,7 @@ final class AdminPage {
 			\__( 'FreeScout', 'solvebeam-mcp-server-for-freescout' ),
 			static function (): void {
 				echo '<p>';
-				\esc_html_e( 'The FreeScout API requires the API & Webhooks module. Create an API key in FreeScout under Manage > API & Webhooks.', 'solvebeam-mcp-server-for-freescout' );
+				\esc_html_e( 'The FreeScout API requires the API & Webhooks module. Create an API key in FreeScout under Manage → API & Webhooks.', 'solvebeam-mcp-server-for-freescout' );
 				echo '</p>';
 			},
 			'solvebeam_freescout_mcp_server'

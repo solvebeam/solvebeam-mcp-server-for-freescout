@@ -2,17 +2,17 @@ msgid ""
 msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Language-Team: \n"
 "Language: nl_NL\n"
+"Language-Team: \n"
 "Last-Translator: \n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: 2026-12-20T19:00:00+00:00\n"
 "POT-Creation-Date: 2026-12-20T18:52:26+00:00\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Project-Id-Version: SolveBeam MCP Server for FreeScout 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/solvebeam-mcp-server-for-freescout\n"
 "X-Domain: solvebeam-mcp-server-for-freescout\n"
 "X-Generator: WP-CLI 3.0.1\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #. Plugin Name of the plugin
 #: solvebeam-mcp-server-for-freescout.php:11
@@ -48,8 +48,8 @@ msgid "FreeScout"
 msgstr "FreeScout"
 
 #: psr-4/AdminPage.php:99
-msgid "The FreeScout API requires the API & Webhooks module. Create an API key in FreeScout under Manage > API & Webhooks."
-msgstr "De FreeScout API vereist de module API & Webhooks. Maak in FreeScout een API-sleutel aan onder Beheer > API & Webhooks."
+msgid "The FreeScout API requires the API & Webhooks module. Create an API key in FreeScout under Manage → API & Webhooks."
+msgstr "De FreeScout API vereist de module API & Webhooks. Maak in FreeScout een API-sleutel aan onder Beheer → API & Webhooks."
 
 #: psr-4/AdminPage.php:107
 msgid "URL"

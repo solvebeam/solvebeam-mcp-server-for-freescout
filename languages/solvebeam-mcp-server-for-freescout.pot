@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-20T18:52:26+00:00\n"
+"POT-Creation-Date: 2026-12-20T18:54:37+00:00\n"
 "Project-Id-Version: SolveBeam MCP Server for FreeScout 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/solvebeam-mcp-server-for-freescout\n"
 "X-Domain: solvebeam-mcp-server-for-freescout\n"
@@ -48,7 +48,7 @@ msgid "FreeScout"
 msgstr ""
 
 #: psr-4/AdminPage.php:99
-msgid "The FreeScout API requires the API & Webhooks module. Create an API key in FreeScout under Manage > API & Webhooks."
+msgid "The FreeScout API requires the API & Webhooks module. Create an API key in FreeScout under Manage → API & Webhooks."
 msgstr ""
 
 #: psr-4/AdminPage.php:107

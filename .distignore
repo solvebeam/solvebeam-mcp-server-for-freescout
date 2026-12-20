@@ -19,6 +19,7 @@ phpstan.neon.dist
 
 /rector.php
 
+/deploy.php
 
 /build/
 

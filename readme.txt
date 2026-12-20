@@ -22,7 +22,7 @@ Requires the API & Webhooks module in FreeScout.
 
 1. Upload the plugin folder to `/wp-content/plugins/`
 2. Activate the plugin through the "Plugins" menu in WordPress
-3. Go to Settings > FreeScout MCP Server and enter the FreeScout URL and API key
+3. Go to Settings → FreeScout MCP Server and enter the FreeScout URL and API key
 
 == Changelog ==
 

@@ -6,4 +6,5 @@
 /.gitignore       export-ignore
 /.wp-env.json     export-ignore
 /phpcs.xml.dist   export-ignore
+/deploy.php       export-ignore
 /rector.php       export-ignore
