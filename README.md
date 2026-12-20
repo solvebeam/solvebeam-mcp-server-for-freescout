@@ -21,7 +21,7 @@ FreeScout has no MCP server or AI abilities of its own. Running the MCP server i
 
 ## Settings
 
-**Settings » FreeScout MCP Server** (`/wp-admin/options-general.php?page=solvebeam_freescout_mcp_server`): the FreeScout URL and an API key from **Manage » API & Webhooks** in FreeScout. The page shows the connection status of the current user, the MCP server URL and the available tools.
+**Settings > FreeScout MCP Server** (`/wp-admin/options-general.php?page=solvebeam_freescout_mcp_server`): the FreeScout URL and an API key from **Manage > API & Webhooks** in FreeScout. The page shows the connection status of the current user, the MCP server URL and the available tools.
 
 The settings can also be defined in `wp-config.php`, which takes precedence and keeps the API key out of the database:
 

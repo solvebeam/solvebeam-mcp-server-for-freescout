@@ -24,7 +24,7 @@ final class Client {
 	 * Construct.
 	 *
 	 * @param string $url     FreeScout URL, for example `https://freescout.example.com`.
-	 * @param string $api_key API key from "Manage » API & Webhooks".
+	 * @param string $api_key API key from "Manage > API & Webhooks".
 	 */
 	public function __construct(
 		private readonly string $url,

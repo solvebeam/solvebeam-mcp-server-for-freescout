@@ -1,0 +1,662 @@
+# Copyright (C) 2026 SolveBeam
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-20T18:52:26+00:00\n"
+"Project-Id-Version: SolveBeam MCP Server for FreeScout 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/solvebeam-mcp-server-for-freescout\n"
+"X-Domain: solvebeam-mcp-server-for-freescout\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: solvebeam-mcp-server-for-freescout.php:11
+#: psr-4/AdminPage.php:60
+#: psr-4/Plugin.php:218
+msgid "SolveBeam MCP Server for FreeScout"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: solvebeam-mcp-server-for-freescout.php:12
+#: solvebeam-mcp-server-for-freescout.php:18
+msgid "https://www.solvebeam.com/"
+msgstr ""
+
+#. Description of the plugin
+#: solvebeam-mcp-server-for-freescout.php:13
+msgid "Model Context Protocol (MCP) server that exposes FreeScout help desk abilities as MCP tools, through the WordPress Abilities API and MCP Adapter."
+msgstr ""
+
+#. Author of the plugin
+#: solvebeam-mcp-server-for-freescout.php:17
+msgid "SolveBeam"
+msgstr ""
+
+#: psr-4/AdminPage.php:61
+msgid "FreeScout MCP Server"
+msgstr ""
+
+#: psr-4/AdminPage.php:96
+#: psr-4/Plugin.php:120
+msgid "FreeScout"
+msgstr ""
+
+#: psr-4/AdminPage.php:99
+msgid "The FreeScout API requires the API & Webhooks module. Create an API key in FreeScout under Manage > API & Webhooks."
+msgstr ""
+
+#: psr-4/AdminPage.php:107
+msgid "URL"
+msgstr ""
+
+#: psr-4/AdminPage.php:118
+msgid "API key"
+msgstr ""
+
+#: psr-4/AdminPage.php:139
+msgid "AI attribution"
+msgstr ""
+
+#: psr-4/AdminPage.php:142
+msgid "Tools that change something require the AI provider and model. They are shown below internal notes and stored in the AI log, never added to replies to customers."
+msgstr ""
+
+#: psr-4/AdminPage.php:150
+msgid "Tag"
+msgstr ""
+
+#: psr-4/AdminPage.php:155
+msgid "Add the ai tag to conversations changed through AI."
+msgstr ""
+
+#: psr-4/AdminPage.php:159
+msgid "Requires the Tags module in FreeScout. Every agent sees the tag."
+msgstr ""
+
+#. translators: %s: constant name
+#: psr-4/AdminPage.php:212
+#, php-format
+msgid "Defined with the %s constant in wp-config.php."
+msgstr ""
+
+#: psr-4/AdminPage.php:218
+msgid "Leave empty to keep the current API key."
+msgstr ""
+
+#: psr-4/AdminPage.php:239
+#: psr-4/AdminPage.php:307
+msgid "Settings"
+msgstr ""
+
+#: psr-4/AdminPage.php:254
+msgid "Enter the FreeScout URL and API key."
+msgstr ""
+
+#. translators: 1: FreeScout user name, 2: email address, 3: number of mailboxes
+#: psr-4/AdminPage.php:283
+#, php-format
+msgid "Connected. You act as FreeScout user %1$s (%2$s) with access to %3$d mailbox."
+msgid_plural "Connected. You act as FreeScout user %1$s (%2$s) with access to %3$d mailboxes."
+msgstr[0] ""
+msgstr[1] ""
+
+#: psr-4/AdminPage.php:308
+msgid "AI log"
+msgstr ""
+
+#: psr-4/AdminPage.php:354
+msgid "Changes made in FreeScout through the MCP server, with the AI provider and model. The texts of notes and replies are in FreeScout."
+msgstr ""
+
+#. translators: %d: conversation ID
+#: psr-4/AdminPage.php:363
+#, php-format
+msgid "Showing conversation %d."
+msgstr ""
+
+#: psr-4/AdminPage.php:368
+msgid "Show all"
+msgstr ""
+
+#: psr-4/AdminPage.php:398
+msgid "Status"
+msgstr ""
+
+#: psr-4/AdminPage.php:402
+msgid "MCP server"
+msgstr ""
+
+#: psr-4/AdminPage.php:405
+msgid "Connect an AI assistant, such as Claude, ChatGPT or Cursor, to FreeScout through the Model Context Protocol (MCP). The tools act as the FreeScout user with the same email address as the WordPress user, and only see the mailboxes of that user."
+msgstr ""
+
+#: psr-4/AdminPage.php:414
+msgid "Copy URL"
+msgstr ""
+
+#: psr-4/AdminPage.php:418
+msgid "Tools"
+msgstr ""
+
+#: psr-4/AiAttribution.php:44
+msgid "ID of the AI provider, for example \"anthropic\", \"openai\" or \"google\"."
+msgstr ""
+
+#: psr-4/AiAttribution.php:49
+msgid "Name of the AI provider, for example \"Anthropic\", \"OpenAI\" or \"Google\"."
+msgstr ""
+
+#: psr-4/AiAttribution.php:53
+msgid "ID of the AI model, for example \"claude-opus-4-1\", \"gpt-5\" or \"gemini-2.5-pro\"."
+msgstr ""
+
+#: psr-4/AiAttribution.php:58
+msgid "Name of the AI model, for example \"Claude Opus 4.1\", \"GPT-5\" or \"Gemini 2.5 Pro\"."
+msgstr ""
+
+#: psr-4/AiAttribution.php:86
+msgid "The AI provider and model are required: pass the provider_id and model_id of the exact AI provider and model you run on in the ai input."
+msgstr ""
+
+#. translators: 1: AI model, 2: AI provider.
+#: psr-4/AiAttribution.php:106
+#, php-format
+msgid "Via %1$s (%2$s)."
+msgstr ""
+
+#: psr-4/AiLogListTable.php:52
+msgid "Date"
+msgstr ""
+
+#: psr-4/AiLogListTable.php:53
+msgid "User"
+msgstr ""
+
+#: psr-4/AiLogListTable.php:54
+msgid "Ability"
+msgstr ""
+
+#: psr-4/AiLogListTable.php:55
+msgid "Conversation"
+msgstr ""
+
+#: psr-4/AiLogListTable.php:56
+msgid "Customer"
+msgstr ""
+
+#: psr-4/AiLogListTable.php:57
+msgid "AI"
+msgstr ""
+
+#: psr-4/AiLogListTable.php:58
+msgid "Changes"
+msgstr ""
+
+#: psr-4/AiLogListTable.php:90
+msgid "No changes made through AI yet."
+msgstr ""
+
+#: psr-4/AiLogListTable.php:113
+msgid "Y-m-d H:i:s"
+msgstr ""
+
+#. translators: %d: FreeScout user ID
+#: psr-4/AiLogListTable.php:120
+#, php-format
+msgid "FreeScout user %d"
+msgstr ""
+
+#: psr-4/AiLogListTable.php:138
+msgid "Only show this conversation"
+msgstr ""
+
+#: psr-4/Context.php:108
+msgid "The FreeScout URL and API key are not configured in WordPress."
+msgstr ""
+
+#: psr-4/Context.php:118
+msgid "The current WordPress user has no email address to find the FreeScout user with."
+msgstr ""
+
+#. translators: %s: email address
+#: psr-4/Context.php:145
+#, php-format
+msgid "There is no FreeScout user with the email address %s of the current WordPress user."
+msgstr ""
+
+#: psr-4/Context.php:152
+msgid "The FreeScout user of the current WordPress user is not active."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:61
+msgid "ID of the conversation, the id in the freescout/search-conversations output. Not the number shown in FreeScout."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:97
+msgid "Search conversations"
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:98
+msgid "Searches FreeScout conversations (tickets) in the mailboxes the user can access, most recently updated first. Returns active and pending conversations unless a status is passed. Use freescout/get-conversation for the messages of a conversation."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:106
+msgid "Only conversations in this mailbox, see freescout/list-mailboxes."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:111
+msgid "Only conversations in this folder, see freescout/list-folders."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:116
+msgid "Statuses to return, default active and pending."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:129
+msgid "Only conversations assigned to this FreeScout user ID, see freescout/get-current-user and freescout/list-users."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:142
+msgid "The conversation number as shown in FreeScout (#123)."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:147
+msgid "Text the subject contains."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:151
+msgid "Name of a tag."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:155
+msgid "Only conversations created since this date and time (ISO 8601, UTC, for example 2026-01-31T00:00:00Z)."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:160
+msgid "Only conversations updated since this date and time (ISO 8601, UTC, for example 2026-01-31T00:00:00Z)."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:200
+msgid "Get conversation"
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:201
+msgid "Returns a FreeScout conversation with all its threads (customer messages, replies, internal notes and actions), newest first, and its tags and custom fields."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:245
+msgid "Create note"
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:246
+msgid "Adds an internal note to a FreeScout conversation, as the FreeScout user of the current user. Notes are only visible to agents, never to the customer."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:255
+msgid "Text of the note, plain text. Blank lines separate paragraphs, URLs become links."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:260
+msgid "New status of the conversation, leave out to keep the status."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:262
+#: psr-4/ConversationsAbilities.php:300
+#: psr-4/ConversationsAbilities.php:350
+#: psr-4/ConversationsAbilities.php:388
+#: psr-4/ConversationsAbilities.php:434
+#: psr-4/ConversationsAbilities.php:506
+#: psr-4/CustomersAbilities.php:198
+#: psr-4/CustomersAbilities.php:231
+msgid "The AI provider and model that made this change. AI assistants must always provide this, with the exact provider and model they run on."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:276
+msgid "Create reply"
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:277
+msgid "Adds a reply to the customer to a FreeScout conversation, as the FreeScout user of the current user. The reply is saved as a draft that the user can review and send in FreeScout. Only set send to true when the user explicitly asks to send the reply now, because then FreeScout emails it to the customer and that cannot be undone."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:286
+msgid "Text of the reply, plain text. Blank lines separate paragraphs, URLs become links. FreeScout adds the signature of the mailbox."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:289
+msgid "CC email addresses."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:290
+msgid "BCC email addresses."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:293
+msgid "Send the reply to the customer now instead of saving a draft. Only when the user explicitly asks for it."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:298
+msgid "New status of the conversation when the reply is sent, default pending."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:314
+msgid "Update conversation"
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:315
+msgid "Changes the status, assignee, mailbox, priority, subject or customer of a FreeScout conversation, as the FreeScout user of the current user. Only pass the fields the user asked to change."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:328
+msgid "FreeScout user ID to assign the conversation to, see freescout/list-users."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:333
+msgid "Mailbox to move the conversation to."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:338
+msgid "Name or ID of a priority level of the FreeScout installation."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:347
+msgid "Customer to link the conversation to, see freescout/search-customers."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:364
+msgid "Update tags"
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:365
+msgid "Adds tags to or removes tags from a FreeScout conversation, other tags stay. Tags that do not exist yet are created, see freescout/list-tags for the existing tags."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:374
+msgid "Names of the tags to add."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:382
+msgid "Names of the tags to remove."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:410
+msgid "Update custom fields"
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:411
+msgid "Sets custom field values of a FreeScout conversation. See freescout/list-custom-fields for the fields of the mailbox. For dropdown fields, the value is the ID of the option, not the label. Requires the Custom Fields module in FreeScout."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:453
+msgid "Create conversation"
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:454
+msgid "Creates a FreeScout conversation, as the FreeScout user of the current user. With thread_type note (default) the conversation starts with an internal note, for example to log a phone call or a task. With thread_type customer it starts with a message from the customer, without emailing anyone. With thread_type message FreeScout emails the text to the customer, which requires send set to true: only when the user explicitly asks to email the customer."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:470
+msgid "Text of the first thread, plain text. Blank lines separate paragraphs, URLs become links."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:475
+msgid "Existing customer, see freescout/search-customers. Either customer_id or customer_email is required."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:480
+msgid "Email address of the customer, FreeScout creates the customer when it does not exist."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:485
+msgid "Type of conversation."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:491
+msgid "note: internal note. customer: message from the customer. message: email from the user to the customer."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:497
+msgid "Required for thread_type message: confirms that the user explicitly asked to email the customer."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:503
+msgid "FreeScout user ID to assign the conversation to."
+msgstr ""
+
+#. translators: %d: conversation ID
+#: psr-4/ConversationsAbilities.php:534
+#, php-format
+msgid "Conversation %d does not exist or is in a mailbox you cannot access."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:561
+#: psr-4/ConversationsAbilities.php:989
+#: psr-4/HelpDeskAbilities.php:339
+#: psr-4/HelpDeskAbilities.php:441
+msgid "You cannot access this mailbox."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:803
+msgid "You cannot move the conversation to a mailbox you cannot access."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:826
+#: psr-4/CustomersAbilities.php:447
+msgid "Pass at least one field to change."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:995
+msgid "A conversation with thread_type message emails the customer. Only pass send true when the user explicitly asked to email the customer, otherwise use thread_type note."
+msgstr ""
+
+#: psr-4/ConversationsAbilities.php:1007
+msgid "Pass customer_id or customer_email."
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:66
+msgid "Phone numbers, replaces the current phone numbers."
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:67
+msgid "Website URLs, replaces the current websites."
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:77
+msgid "Two-letter ISO country code, for example NL."
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:94
+msgid "ID of the customer, see freescout/search-customers."
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:108
+msgid "Search customers"
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:109
+msgid "Searches FreeScout customers by name, email address or phone number. Use freescout/search-conversations with customer_id for the conversations of a customer."
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:121
+msgid "Only customers updated since this date and time (ISO 8601, UTC)."
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:161
+msgid "Get customer"
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:162
+msgid "Returns a FreeScout customer with email addresses, phone numbers, address, notes and custom fields."
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:182
+msgid "Create customer"
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:183
+msgid "Creates a FreeScout customer. Refuses to create a customer when one of the email addresses already belongs to a customer, use freescout/update-customer for that customer instead."
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:214
+msgid "Update customer"
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:215
+msgid "Updates a FreeScout customer. Only pass the fields the user asked to change. Use emails_add to add email addresses, the current addresses stay."
+msgstr ""
+
+#: psr-4/CustomersAbilities.php:225
+msgid "Email addresses to add to the customer."
+msgstr ""
+
+#. translators: 1: email address, 2: customer ID
+#: psr-4/CustomersAbilities.php:392
+#, php-format
+msgid "The email address %1$s already belongs to customer %2$d."
+msgstr ""
+
+#: psr-4/Format.php:121
+msgid "user (FreeScout agent) or customer."
+msgstr ""
+
+#: psr-4/Format.php:192
+msgid "ID of the conversation, used by the other FreeScout tools."
+msgstr ""
+
+#: psr-4/Format.php:196
+msgid "Number of the conversation as shown in FreeScout (#123), not the ID."
+msgstr ""
+
+#: psr-4/Format.php:200
+msgid "Link to the conversation in FreeScout."
+msgstr ""
+
+#: psr-4/Format.php:206
+msgid "email, phone or chat."
+msgstr ""
+
+#: psr-4/Format.php:210
+msgid "active, pending, closed or spam."
+msgstr ""
+
+#: psr-4/Format.php:214
+msgid "draft, published or deleted."
+msgstr ""
+
+#: psr-4/Format.php:287
+msgid "customer (message from the customer), message (reply from an agent), note (internal note) or lineitem (action, such as a status change)."
+msgstr ""
+
+#: psr-4/Format.php:298
+msgid "Text of the thread, converted from HTML to plain text."
+msgstr ""
+
+#: psr-4/Format.php:493
+msgid "Page of results to return."
+msgstr ""
+
+#: psr-4/Format.php:499
+msgid "Maximum number of results to return."
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:41
+msgid "ID of the mailbox, see freescout/list-mailboxes."
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:65
+msgid "Get current user"
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:66
+msgid "Returns the FreeScout user the tools act as, which is the FreeScout user with the email address of the current WordPress user, and the IDs of the mailboxes this user can access. Use the id as assigned_to to find the conversations of the user."
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:79
+msgid "URL of FreeScout."
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:92
+msgid "List mailboxes"
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:93
+msgid "Returns the FreeScout mailboxes the user can access."
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:114
+msgid "List folders"
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:115
+msgid "Returns the folders of a FreeScout mailbox for the user, such as Unassigned, Mine, Assigned, Closed and Spam, with the number of (active) conversations."
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:137
+msgid "1 Unassigned, 20 Mine, 25 Starred, 30 Drafts, 40 Assigned, 60 Closed, 80 Spam, 110 Deleted."
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:155
+msgid "List users"
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:156
+msgid "Returns the FreeScout users (agents), for example to assign a conversation."
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:164
+msgid "Only the user with this email address."
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:193
+msgid "List tags"
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:194
+msgid "Returns the tags in FreeScout with the number of conversations per tag. Requires the Tags module in FreeScout."
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:230
+msgid "List custom fields"
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:231
+msgid "Returns the conversation custom fields of a FreeScout mailbox, with the options of dropdown fields. Requires the Custom Fields module in FreeScout."
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:253
+msgid "singleline, multiline, dropdown, date or number."
+msgstr ""
+
+#: psr-4/HelpDeskAbilities.php:258
+msgid "Options of a dropdown field. Pass the id as value."
+msgstr ""
+
+#: psr-4/Plugin.php:121
+msgid "Abilities for working with conversations and customers in the FreeScout help desk."
+msgstr ""
+
+#: psr-4/Plugin.php:193
+msgid "Tools for the FreeScout help desk. They act as the FreeScout user with the email address of the logged-in WordPress user, and only see the mailboxes of that user. Use freescout/get-current-user to find out who that is. Tools that change something require the ai input with the exact AI provider and model you run on."
+msgstr ""
+
+#: psr-4/Plugin.php:194
+msgid "Conversations have an id and a number: the number is what users see in FreeScout (#123), the tools need the id. Search by number with freescout/search-conversations. Read a conversation with freescout/get-conversation before replying or changing it, and share its url with the user."
+msgstr ""
+
+#: psr-4/Plugin.php:195
+msgid "Replies to customers are saved as drafts that the user reviews and sends in FreeScout. Only send a reply or email a customer when the user explicitly asks for it, sending cannot be undone. Internal notes are never visible to customers."
+msgstr ""
+
+#: psr-4/Plugin.php:196
+msgid "Conversations contain personal data of customers. Only use it for the task the user asked for."
+msgstr ""
+
+#: psr-4/Plugin.php:219
+msgid "MCP server with tools for the FreeScout help desk."
+msgstr ""

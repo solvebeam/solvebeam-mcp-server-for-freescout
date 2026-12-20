@@ -1,0 +1,662 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: \n"
+"Language: nl_NL\n"
+"Last-Translator: \n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-20T19:00:00+00:00\n"
+"POT-Creation-Date: 2026-12-20T18:52:26+00:00\n"
+"Project-Id-Version: SolveBeam MCP Server for FreeScout 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/solvebeam-mcp-server-for-freescout\n"
+"X-Domain: solvebeam-mcp-server-for-freescout\n"
+"X-Generator: WP-CLI 3.0.1\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Plugin Name of the plugin
+#: solvebeam-mcp-server-for-freescout.php:11
+#: psr-4/AdminPage.php:60
+#: psr-4/Plugin.php:218
+msgid "SolveBeam MCP Server for FreeScout"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: solvebeam-mcp-server-for-freescout.php:12
+#: solvebeam-mcp-server-for-freescout.php:18
+msgid "https://www.solvebeam.com/"
+msgstr ""
+
+#. Description of the plugin
+#: solvebeam-mcp-server-for-freescout.php:13
+msgid "Model Context Protocol (MCP) server that exposes FreeScout help desk abilities as MCP tools, through the WordPress Abilities API and MCP Adapter."
+msgstr "Model Context Protocol (MCP)-server die mogelijkheden van de FreeScout-helpdesk beschikbaar maakt als MCP-tools, via de WordPress Abilities API en MCP Adapter."
+
+#. Author of the plugin
+#: solvebeam-mcp-server-for-freescout.php:17
+msgid "SolveBeam"
+msgstr ""
+
+#: psr-4/AdminPage.php:61
+msgid "FreeScout MCP Server"
+msgstr "FreeScout MCP-server"
+
+#: psr-4/AdminPage.php:96
+#: psr-4/Plugin.php:120
+msgid "FreeScout"
+msgstr "FreeScout"
+
+#: psr-4/AdminPage.php:99
+msgid "The FreeScout API requires the API & Webhooks module. Create an API key in FreeScout under Manage > API & Webhooks."
+msgstr "De FreeScout API vereist de module API & Webhooks. Maak in FreeScout een API-sleutel aan onder Beheer > API & Webhooks."
+
+#: psr-4/AdminPage.php:107
+msgid "URL"
+msgstr "URL"
+
+#: psr-4/AdminPage.php:118
+msgid "API key"
+msgstr "API-sleutel"
+
+#: psr-4/AdminPage.php:139
+msgid "AI attribution"
+msgstr "AI-attributie"
+
+#: psr-4/AdminPage.php:142
+msgid "Tools that change something require the AI provider and model. They are shown below internal notes and stored in the AI log, never added to replies to customers."
+msgstr "Tools die iets wijzigen vereisen de AI-provider en het AI-model. Die worden getoond onder interne notities en opgeslagen in het AI-logboek, nooit toegevoegd aan antwoorden aan klanten."
+
+#: psr-4/AdminPage.php:150
+msgid "Tag"
+msgstr "Tag"
+
+#: psr-4/AdminPage.php:155
+msgid "Add the ai tag to conversations changed through AI."
+msgstr "De tag ai toevoegen aan gesprekken die via AI zijn gewijzigd."
+
+#: psr-4/AdminPage.php:159
+msgid "Requires the Tags module in FreeScout. Every agent sees the tag."
+msgstr "Vereist de module Tags in FreeScout. Elke medewerker ziet de tag."
+
+#. translators: %s: constant name
+#: psr-4/AdminPage.php:212
+#, php-format
+msgid "Defined with the %s constant in wp-config.php."
+msgstr "Gedefinieerd met de constante %s in wp-config.php."
+
+#: psr-4/AdminPage.php:218
+msgid "Leave empty to keep the current API key."
+msgstr "Laat leeg om de huidige API-sleutel te behouden."
+
+#: psr-4/AdminPage.php:239
+#: psr-4/AdminPage.php:307
+msgid "Settings"
+msgstr "Instellingen"
+
+#: psr-4/AdminPage.php:254
+msgid "Enter the FreeScout URL and API key."
+msgstr "Vul de FreeScout-URL en API-sleutel in."
+
+#. translators: 1: FreeScout user name, 2: email address, 3: number of mailboxes
+#: psr-4/AdminPage.php:283
+#, php-format
+msgid "Connected. You act as FreeScout user %1$s (%2$s) with access to %3$d mailbox."
+msgid_plural "Connected. You act as FreeScout user %1$s (%2$s) with access to %3$d mailboxes."
+msgstr[0] "Verbonden. Je werkt als FreeScout-gebruiker %1$s (%2$s) met toegang tot %3$d mailbox."
+msgstr[1] "Verbonden. Je werkt als FreeScout-gebruiker %1$s (%2$s) met toegang tot %3$d mailboxen."
+
+#: psr-4/AdminPage.php:308
+msgid "AI log"
+msgstr "AI-logboek"
+
+#: psr-4/AdminPage.php:354
+msgid "Changes made in FreeScout through the MCP server, with the AI provider and model. The texts of notes and replies are in FreeScout."
+msgstr "Wijzigingen die via de MCP-server in FreeScout zijn gedaan, met de AI-provider en het AI-model. De teksten van notities en antwoorden staan in FreeScout."
+
+#. translators: %d: conversation ID
+#: psr-4/AdminPage.php:363
+#, php-format
+msgid "Showing conversation %d."
+msgstr "Gesprek %d wordt getoond."
+
+#: psr-4/AdminPage.php:368
+msgid "Show all"
+msgstr "Alles tonen"
+
+#: psr-4/AdminPage.php:398
+msgid "Status"
+msgstr "Status"
+
+#: psr-4/AdminPage.php:402
+msgid "MCP server"
+msgstr "MCP-server"
+
+#: psr-4/AdminPage.php:405
+msgid "Connect an AI assistant, such as Claude, ChatGPT or Cursor, to FreeScout through the Model Context Protocol (MCP). The tools act as the FreeScout user with the same email address as the WordPress user, and only see the mailboxes of that user."
+msgstr "Verbind een AI-assistent, zoals Claude, ChatGPT of Cursor, via het Model Context Protocol (MCP) met FreeScout. De tools werken als de FreeScout-gebruiker met hetzelfde e-mailadres als de WordPress-gebruiker, en zien alleen de mailboxen van die gebruiker."
+
+#: psr-4/AdminPage.php:414
+msgid "Copy URL"
+msgstr "URL kopiëren"
+
+#: psr-4/AdminPage.php:418
+msgid "Tools"
+msgstr "Tools"
+
+#: psr-4/AiAttribution.php:44
+msgid "ID of the AI provider, for example \"anthropic\", \"openai\" or \"google\"."
+msgstr "ID van de AI-provider, bijvoorbeeld \"anthropic\", \"openai\" of \"google\"."
+
+#: psr-4/AiAttribution.php:49
+msgid "Name of the AI provider, for example \"Anthropic\", \"OpenAI\" or \"Google\"."
+msgstr "Naam van de AI-provider, bijvoorbeeld \"Anthropic\", \"OpenAI\" of \"Google\"."
+
+#: psr-4/AiAttribution.php:53
+msgid "ID of the AI model, for example \"claude-opus-4-1\", \"gpt-5\" or \"gemini-2.5-pro\"."
+msgstr "ID van het AI-model, bijvoorbeeld \"claude-opus-4-1\", \"gpt-5\" of \"gemini-2.5-pro\"."
+
+#: psr-4/AiAttribution.php:58
+msgid "Name of the AI model, for example \"Claude Opus 4.1\", \"GPT-5\" or \"Gemini 2.5 Pro\"."
+msgstr "Naam van het AI-model, bijvoorbeeld \"Claude Opus 4.1\", \"GPT-5\" of \"Gemini 2.5 Pro\"."
+
+#: psr-4/AiAttribution.php:86
+msgid "The AI provider and model are required: pass the provider_id and model_id of the exact AI provider and model you run on in the ai input."
+msgstr "De AI-provider en het AI-model zijn verplicht: geef in de ai-invoer de provider_id en model_id door van de exacte AI-provider en het exacte AI-model waarop je draait."
+
+#. translators: 1: AI model, 2: AI provider.
+#: psr-4/AiAttribution.php:106
+#, php-format
+msgid "Via %1$s (%2$s)."
+msgstr "Via %1$s (%2$s)."
+
+#: psr-4/AiLogListTable.php:52
+msgid "Date"
+msgstr "Datum"
+
+#: psr-4/AiLogListTable.php:53
+msgid "User"
+msgstr "Gebruiker"
+
+#: psr-4/AiLogListTable.php:54
+msgid "Ability"
+msgstr "Mogelijkheid"
+
+#: psr-4/AiLogListTable.php:55
+msgid "Conversation"
+msgstr "Gesprek"
+
+#: psr-4/AiLogListTable.php:56
+msgid "Customer"
+msgstr "Klant"
+
+#: psr-4/AiLogListTable.php:57
+msgid "AI"
+msgstr "AI"
+
+#: psr-4/AiLogListTable.php:58
+msgid "Changes"
+msgstr "Wijzigingen"
+
+#: psr-4/AiLogListTable.php:90
+msgid "No changes made through AI yet."
+msgstr "Nog geen wijzigingen via AI."
+
+#: psr-4/AiLogListTable.php:113
+msgid "Y-m-d H:i:s"
+msgstr "d-m-Y H:i:s"
+
+#. translators: %d: FreeScout user ID
+#: psr-4/AiLogListTable.php:120
+#, php-format
+msgid "FreeScout user %d"
+msgstr "FreeScout-gebruiker %d"
+
+#: psr-4/AiLogListTable.php:138
+msgid "Only show this conversation"
+msgstr "Alleen dit gesprek tonen"
+
+#: psr-4/Context.php:108
+msgid "The FreeScout URL and API key are not configured in WordPress."
+msgstr "De FreeScout-URL en API-sleutel zijn niet ingesteld in WordPress."
+
+#: psr-4/Context.php:118
+msgid "The current WordPress user has no email address to find the FreeScout user with."
+msgstr "De huidige WordPress-gebruiker heeft geen e-mailadres om de FreeScout-gebruiker mee te vinden."
+
+#. translators: %s: email address
+#: psr-4/Context.php:145
+#, php-format
+msgid "There is no FreeScout user with the email address %s of the current WordPress user."
+msgstr "Er is geen FreeScout-gebruiker met het e-mailadres %s van de huidige WordPress-gebruiker."
+
+#: psr-4/Context.php:152
+msgid "The FreeScout user of the current WordPress user is not active."
+msgstr "De FreeScout-gebruiker van de huidige WordPress-gebruiker is niet actief."
+
+#: psr-4/ConversationsAbilities.php:61
+msgid "ID of the conversation, the id in the freescout/search-conversations output. Not the number shown in FreeScout."
+msgstr "ID van het gesprek, de id in de uitvoer van freescout/search-conversations. Niet het nummer dat FreeScout toont."
+
+#: psr-4/ConversationsAbilities.php:97
+msgid "Search conversations"
+msgstr "Gesprekken zoeken"
+
+#: psr-4/ConversationsAbilities.php:98
+msgid "Searches FreeScout conversations (tickets) in the mailboxes the user can access, most recently updated first. Returns active and pending conversations unless a status is passed. Use freescout/get-conversation for the messages of a conversation."
+msgstr "Zoekt FreeScout-gesprekken (tickets) in de mailboxen waar de gebruiker toegang toe heeft, meest recent bijgewerkt eerst. Geeft actieve en wachtende gesprekken, tenzij een status wordt doorgegeven. Gebruik freescout/get-conversation voor de berichten van een gesprek."
+
+#: psr-4/ConversationsAbilities.php:106
+msgid "Only conversations in this mailbox, see freescout/list-mailboxes."
+msgstr "Alleen gesprekken in deze mailbox, zie freescout/list-mailboxes."
+
+#: psr-4/ConversationsAbilities.php:111
+msgid "Only conversations in this folder, see freescout/list-folders."
+msgstr "Alleen gesprekken in deze map, zie freescout/list-folders."
+
+#: psr-4/ConversationsAbilities.php:116
+msgid "Statuses to return, default active and pending."
+msgstr "Statussen om te geven, standaard active en pending."
+
+#: psr-4/ConversationsAbilities.php:129
+msgid "Only conversations assigned to this FreeScout user ID, see freescout/get-current-user and freescout/list-users."
+msgstr "Alleen gesprekken toegewezen aan dit FreeScout-gebruikers-ID, zie freescout/get-current-user en freescout/list-users."
+
+#: psr-4/ConversationsAbilities.php:142
+msgid "The conversation number as shown in FreeScout (#123)."
+msgstr "Het gespreksnummer zoals FreeScout het toont (#123)."
+
+#: psr-4/ConversationsAbilities.php:147
+msgid "Text the subject contains."
+msgstr "Tekst die in het onderwerp staat."
+
+#: psr-4/ConversationsAbilities.php:151
+msgid "Name of a tag."
+msgstr "Naam van een tag."
+
+#: psr-4/ConversationsAbilities.php:155
+msgid "Only conversations created since this date and time (ISO 8601, UTC, for example 2026-01-31T00:00:00Z)."
+msgstr "Alleen gesprekken aangemaakt sinds deze datum en tijd (ISO 8601, UTC, bijvoorbeeld 2026-01-31T00:00:00Z)."
+
+#: psr-4/ConversationsAbilities.php:160
+msgid "Only conversations updated since this date and time (ISO 8601, UTC, for example 2026-01-31T00:00:00Z)."
+msgstr "Alleen gesprekken bijgewerkt sinds deze datum en tijd (ISO 8601, UTC, bijvoorbeeld 2026-01-31T00:00:00Z)."
+
+#: psr-4/ConversationsAbilities.php:200
+msgid "Get conversation"
+msgstr "Gesprek ophalen"
+
+#: psr-4/ConversationsAbilities.php:201
+msgid "Returns a FreeScout conversation with all its threads (customer messages, replies, internal notes and actions), newest first, and its tags and custom fields."
+msgstr "Geeft een FreeScout-gesprek met al zijn berichten (berichten van de klant, antwoorden, interne notities en acties), nieuwste eerst, en zijn tags en aangepaste velden."
+
+#: psr-4/ConversationsAbilities.php:245
+msgid "Create note"
+msgstr "Notitie aanmaken"
+
+#: psr-4/ConversationsAbilities.php:246
+msgid "Adds an internal note to a FreeScout conversation, as the FreeScout user of the current user. Notes are only visible to agents, never to the customer."
+msgstr "Voegt een interne notitie toe aan een FreeScout-gesprek, als de FreeScout-gebruiker van de huidige gebruiker. Notities zijn alleen zichtbaar voor medewerkers, nooit voor de klant."
+
+#: psr-4/ConversationsAbilities.php:255
+msgid "Text of the note, plain text. Blank lines separate paragraphs, URLs become links."
+msgstr "Tekst van de notitie, platte tekst. Lege regels scheiden alinea's, URL's worden links."
+
+#: psr-4/ConversationsAbilities.php:260
+msgid "New status of the conversation, leave out to keep the status."
+msgstr "Nieuwe status van het gesprek, laat weg om de status te behouden."
+
+#: psr-4/ConversationsAbilities.php:262
+#: psr-4/ConversationsAbilities.php:300
+#: psr-4/ConversationsAbilities.php:350
+#: psr-4/ConversationsAbilities.php:388
+#: psr-4/ConversationsAbilities.php:434
+#: psr-4/ConversationsAbilities.php:506
+#: psr-4/CustomersAbilities.php:198
+#: psr-4/CustomersAbilities.php:231
+msgid "The AI provider and model that made this change. AI assistants must always provide this, with the exact provider and model they run on."
+msgstr "De AI-provider en het AI-model die deze wijziging hebben gedaan. AI-assistenten moeten dit altijd doorgeven, met de exacte provider en het exacte model waarop ze draaien."
+
+#: psr-4/ConversationsAbilities.php:276
+msgid "Create reply"
+msgstr "Antwoord aanmaken"
+
+#: psr-4/ConversationsAbilities.php:277
+msgid "Adds a reply to the customer to a FreeScout conversation, as the FreeScout user of the current user. The reply is saved as a draft that the user can review and send in FreeScout. Only set send to true when the user explicitly asks to send the reply now, because then FreeScout emails it to the customer and that cannot be undone."
+msgstr "Voegt een antwoord aan de klant toe aan een FreeScout-gesprek, als de FreeScout-gebruiker van de huidige gebruiker. Het antwoord wordt opgeslagen als concept dat de gebruiker in FreeScout kan controleren en versturen. Zet send alleen op true als de gebruiker uitdrukkelijk vraagt het antwoord nu te versturen, want dan mailt FreeScout het naar de klant en dat kan niet ongedaan worden gemaakt."
+
+#: psr-4/ConversationsAbilities.php:286
+msgid "Text of the reply, plain text. Blank lines separate paragraphs, URLs become links. FreeScout adds the signature of the mailbox."
+msgstr "Tekst van het antwoord, platte tekst. Lege regels scheiden alinea's, URL's worden links. FreeScout voegt de handtekening van de mailbox toe."
+
+#: psr-4/ConversationsAbilities.php:289
+msgid "CC email addresses."
+msgstr "CC-e-mailadressen."
+
+#: psr-4/ConversationsAbilities.php:290
+msgid "BCC email addresses."
+msgstr "BCC-e-mailadressen."
+
+#: psr-4/ConversationsAbilities.php:293
+msgid "Send the reply to the customer now instead of saving a draft. Only when the user explicitly asks for it."
+msgstr "Het antwoord nu naar de klant versturen in plaats van een concept op te slaan. Alleen als de gebruiker daar uitdrukkelijk om vraagt."
+
+#: psr-4/ConversationsAbilities.php:298
+msgid "New status of the conversation when the reply is sent, default pending."
+msgstr "Nieuwe status van het gesprek als het antwoord wordt verstuurd, standaard pending."
+
+#: psr-4/ConversationsAbilities.php:314
+msgid "Update conversation"
+msgstr "Gesprek bijwerken"
+
+#: psr-4/ConversationsAbilities.php:315
+msgid "Changes the status, assignee, mailbox, priority, subject or customer of a FreeScout conversation, as the FreeScout user of the current user. Only pass the fields the user asked to change."
+msgstr "Wijzigt de status, toegewezen medewerker, mailbox, prioriteit, het onderwerp of de klant van een FreeScout-gesprek, als de FreeScout-gebruiker van de huidige gebruiker. Geef alleen de velden door die de gebruiker wil wijzigen."
+
+#: psr-4/ConversationsAbilities.php:328
+msgid "FreeScout user ID to assign the conversation to, see freescout/list-users."
+msgstr "FreeScout-gebruikers-ID om het gesprek aan toe te wijzen, zie freescout/list-users."
+
+#: psr-4/ConversationsAbilities.php:333
+msgid "Mailbox to move the conversation to."
+msgstr "Mailbox om het gesprek naartoe te verplaatsen."
+
+#: psr-4/ConversationsAbilities.php:338
+msgid "Name or ID of a priority level of the FreeScout installation."
+msgstr "Naam of ID van een prioriteitsniveau van de FreeScout-installatie."
+
+#: psr-4/ConversationsAbilities.php:347
+msgid "Customer to link the conversation to, see freescout/search-customers."
+msgstr "Klant om het gesprek aan te koppelen, zie freescout/search-customers."
+
+#: psr-4/ConversationsAbilities.php:364
+msgid "Update tags"
+msgstr "Tags bijwerken"
+
+#: psr-4/ConversationsAbilities.php:365
+msgid "Adds tags to or removes tags from a FreeScout conversation, other tags stay. Tags that do not exist yet are created, see freescout/list-tags for the existing tags."
+msgstr "Voegt tags toe aan of verwijdert tags van een FreeScout-gesprek, andere tags blijven. Tags die nog niet bestaan worden aangemaakt, zie freescout/list-tags voor de bestaande tags."
+
+#: psr-4/ConversationsAbilities.php:374
+msgid "Names of the tags to add."
+msgstr "Namen van de tags om toe te voegen."
+
+#: psr-4/ConversationsAbilities.php:382
+msgid "Names of the tags to remove."
+msgstr "Namen van de tags om te verwijderen."
+
+#: psr-4/ConversationsAbilities.php:410
+msgid "Update custom fields"
+msgstr "Aangepaste velden bijwerken"
+
+#: psr-4/ConversationsAbilities.php:411
+msgid "Sets custom field values of a FreeScout conversation. See freescout/list-custom-fields for the fields of the mailbox. For dropdown fields, the value is the ID of the option, not the label. Requires the Custom Fields module in FreeScout."
+msgstr "Stelt waarden van aangepaste velden van een FreeScout-gesprek in. Zie freescout/list-custom-fields voor de velden van de mailbox. Bij keuzelijstvelden is de waarde het ID van de optie, niet het label. Vereist de module Custom Fields in FreeScout."
+
+#: psr-4/ConversationsAbilities.php:453
+msgid "Create conversation"
+msgstr "Gesprek aanmaken"
+
+#: psr-4/ConversationsAbilities.php:454
+msgid "Creates a FreeScout conversation, as the FreeScout user of the current user. With thread_type note (default) the conversation starts with an internal note, for example to log a phone call or a task. With thread_type customer it starts with a message from the customer, without emailing anyone. With thread_type message FreeScout emails the text to the customer, which requires send set to true: only when the user explicitly asks to email the customer."
+msgstr "Maakt een FreeScout-gesprek aan, als de FreeScout-gebruiker van de huidige gebruiker. Met thread_type note (standaard) begint het gesprek met een interne notitie, bijvoorbeeld om een telefoongesprek of een taak vast te leggen. Met thread_type customer begint het met een bericht van de klant, zonder dat iemand wordt gemaild. Met thread_type message mailt FreeScout de tekst naar de klant, wat vereist dat send op true staat: alleen als de gebruiker uitdrukkelijk vraagt de klant te mailen."
+
+#: psr-4/ConversationsAbilities.php:470
+msgid "Text of the first thread, plain text. Blank lines separate paragraphs, URLs become links."
+msgstr "Tekst van het eerste bericht, platte tekst. Lege regels scheiden alinea's, URL's worden links."
+
+#: psr-4/ConversationsAbilities.php:475
+msgid "Existing customer, see freescout/search-customers. Either customer_id or customer_email is required."
+msgstr "Bestaande klant, zie freescout/search-customers. customer_id of customer_email is verplicht."
+
+#: psr-4/ConversationsAbilities.php:480
+msgid "Email address of the customer, FreeScout creates the customer when it does not exist."
+msgstr "E-mailadres van de klant, FreeScout maakt de klant aan als die niet bestaat."
+
+#: psr-4/ConversationsAbilities.php:485
+msgid "Type of conversation."
+msgstr "Soort gesprek."
+
+#: psr-4/ConversationsAbilities.php:491
+msgid "note: internal note. customer: message from the customer. message: email from the user to the customer."
+msgstr "note: interne notitie. customer: bericht van de klant. message: e-mail van de gebruiker aan de klant."
+
+#: psr-4/ConversationsAbilities.php:497
+msgid "Required for thread_type message: confirms that the user explicitly asked to email the customer."
+msgstr "Verplicht bij thread_type message: bevestigt dat de gebruiker uitdrukkelijk heeft gevraagd de klant te mailen."
+
+#: psr-4/ConversationsAbilities.php:503
+msgid "FreeScout user ID to assign the conversation to."
+msgstr "FreeScout-gebruikers-ID om het gesprek aan toe te wijzen."
+
+#. translators: %d: conversation ID
+#: psr-4/ConversationsAbilities.php:534
+#, php-format
+msgid "Conversation %d does not exist or is in a mailbox you cannot access."
+msgstr "Gesprek %d bestaat niet of staat in een mailbox waar je geen toegang toe hebt."
+
+#: psr-4/ConversationsAbilities.php:561
+#: psr-4/ConversationsAbilities.php:989
+#: psr-4/HelpDeskAbilities.php:339
+#: psr-4/HelpDeskAbilities.php:441
+msgid "You cannot access this mailbox."
+msgstr "Je hebt geen toegang tot deze mailbox."
+
+#: psr-4/ConversationsAbilities.php:803
+msgid "You cannot move the conversation to a mailbox you cannot access."
+msgstr "Je kunt het gesprek niet verplaatsen naar een mailbox waar je geen toegang toe hebt."
+
+#: psr-4/ConversationsAbilities.php:826
+#: psr-4/CustomersAbilities.php:447
+msgid "Pass at least one field to change."
+msgstr "Geef minstens één veld door om te wijzigen."
+
+#: psr-4/ConversationsAbilities.php:995
+msgid "A conversation with thread_type message emails the customer. Only pass send true when the user explicitly asked to email the customer, otherwise use thread_type note."
+msgstr "Een gesprek met thread_type message mailt de klant. Geef send alleen true mee als de gebruiker uitdrukkelijk heeft gevraagd de klant te mailen, gebruik anders thread_type note."
+
+#: psr-4/ConversationsAbilities.php:1007
+msgid "Pass customer_id or customer_email."
+msgstr "Geef customer_id of customer_email door."
+
+#: psr-4/CustomersAbilities.php:66
+msgid "Phone numbers, replaces the current phone numbers."
+msgstr "Telefoonnummers, vervangt de huidige telefoonnummers."
+
+#: psr-4/CustomersAbilities.php:67
+msgid "Website URLs, replaces the current websites."
+msgstr "Website-URL's, vervangt de huidige websites."
+
+#: psr-4/CustomersAbilities.php:77
+msgid "Two-letter ISO country code, for example NL."
+msgstr "Landcode van twee letters volgens ISO, bijvoorbeeld NL."
+
+#: psr-4/CustomersAbilities.php:94
+msgid "ID of the customer, see freescout/search-customers."
+msgstr "ID van de klant, zie freescout/search-customers."
+
+#: psr-4/CustomersAbilities.php:108
+msgid "Search customers"
+msgstr "Klanten zoeken"
+
+#: psr-4/CustomersAbilities.php:109
+msgid "Searches FreeScout customers by name, email address or phone number. Use freescout/search-conversations with customer_id for the conversations of a customer."
+msgstr "Zoekt FreeScout-klanten op naam, e-mailadres of telefoonnummer. Gebruik freescout/search-conversations met customer_id voor de gesprekken van een klant."
+
+#: psr-4/CustomersAbilities.php:121
+msgid "Only customers updated since this date and time (ISO 8601, UTC)."
+msgstr "Alleen klanten bijgewerkt sinds deze datum en tijd (ISO 8601, UTC)."
+
+#: psr-4/CustomersAbilities.php:161
+msgid "Get customer"
+msgstr "Klant ophalen"
+
+#: psr-4/CustomersAbilities.php:162
+msgid "Returns a FreeScout customer with email addresses, phone numbers, address, notes and custom fields."
+msgstr "Geeft een FreeScout-klant met e-mailadressen, telefoonnummers, adres, notities en aangepaste velden."
+
+#: psr-4/CustomersAbilities.php:182
+msgid "Create customer"
+msgstr "Klant aanmaken"
+
+#: psr-4/CustomersAbilities.php:183
+msgid "Creates a FreeScout customer. Refuses to create a customer when one of the email addresses already belongs to a customer, use freescout/update-customer for that customer instead."
+msgstr "Maakt een FreeScout-klant aan. Weigert een klant aan te maken als een van de e-mailadressen al bij een klant hoort, gebruik in dat geval freescout/update-customer voor die klant."
+
+#: psr-4/CustomersAbilities.php:214
+msgid "Update customer"
+msgstr "Klant bijwerken"
+
+#: psr-4/CustomersAbilities.php:215
+msgid "Updates a FreeScout customer. Only pass the fields the user asked to change. Use emails_add to add email addresses, the current addresses stay."
+msgstr "Werkt een FreeScout-klant bij. Geef alleen de velden door die de gebruiker wil wijzigen. Gebruik emails_add om e-mailadressen toe te voegen, de huidige adressen blijven."
+
+#: psr-4/CustomersAbilities.php:225
+msgid "Email addresses to add to the customer."
+msgstr "E-mailadressen om aan de klant toe te voegen."
+
+#. translators: 1: email address, 2: customer ID
+#: psr-4/CustomersAbilities.php:392
+#, php-format
+msgid "The email address %1$s already belongs to customer %2$d."
+msgstr "Het e-mailadres %1$s hoort al bij klant %2$d."
+
+#: psr-4/Format.php:121
+msgid "user (FreeScout agent) or customer."
+msgstr "user (FreeScout-medewerker) of customer."
+
+#: psr-4/Format.php:192
+msgid "ID of the conversation, used by the other FreeScout tools."
+msgstr "ID van het gesprek, gebruikt door de andere FreeScout-tools."
+
+#: psr-4/Format.php:196
+msgid "Number of the conversation as shown in FreeScout (#123), not the ID."
+msgstr "Nummer van het gesprek zoals FreeScout het toont (#123), niet het ID."
+
+#: psr-4/Format.php:200
+msgid "Link to the conversation in FreeScout."
+msgstr "Link naar het gesprek in FreeScout."
+
+#: psr-4/Format.php:206
+msgid "email, phone or chat."
+msgstr "email, phone of chat."
+
+#: psr-4/Format.php:210
+msgid "active, pending, closed or spam."
+msgstr "active, pending, closed of spam."
+
+#: psr-4/Format.php:214
+msgid "draft, published or deleted."
+msgstr "draft, published of deleted."
+
+#: psr-4/Format.php:287
+msgid "customer (message from the customer), message (reply from an agent), note (internal note) or lineitem (action, such as a status change)."
+msgstr "customer (bericht van de klant), message (antwoord van een medewerker), note (interne notitie) of lineitem (actie, zoals een statuswijziging)."
+
+#: psr-4/Format.php:298
+msgid "Text of the thread, converted from HTML to plain text."
+msgstr "Tekst van het bericht, omgezet van HTML naar platte tekst."
+
+#: psr-4/Format.php:493
+msgid "Page of results to return."
+msgstr "Pagina met resultaten om te geven."
+
+#: psr-4/Format.php:499
+msgid "Maximum number of results to return."
+msgstr "Maximaal aantal resultaten om te geven."
+
+#: psr-4/HelpDeskAbilities.php:41
+msgid "ID of the mailbox, see freescout/list-mailboxes."
+msgstr "ID van de mailbox, zie freescout/list-mailboxes."
+
+#: psr-4/HelpDeskAbilities.php:65
+msgid "Get current user"
+msgstr "Huidige gebruiker ophalen"
+
+#: psr-4/HelpDeskAbilities.php:66
+msgid "Returns the FreeScout user the tools act as, which is the FreeScout user with the email address of the current WordPress user, and the IDs of the mailboxes this user can access. Use the id as assigned_to to find the conversations of the user."
+msgstr "Geeft de FreeScout-gebruiker als wie de tools werken, de FreeScout-gebruiker met het e-mailadres van de huidige WordPress-gebruiker, en de ID's van de mailboxen waar deze gebruiker toegang toe heeft. Gebruik de id als assigned_to om de gesprekken van de gebruiker te vinden."
+
+#: psr-4/HelpDeskAbilities.php:79
+msgid "URL of FreeScout."
+msgstr "URL van FreeScout."
+
+#: psr-4/HelpDeskAbilities.php:92
+msgid "List mailboxes"
+msgstr "Mailboxen weergeven"
+
+#: psr-4/HelpDeskAbilities.php:93
+msgid "Returns the FreeScout mailboxes the user can access."
+msgstr "Geeft de FreeScout-mailboxen waar de gebruiker toegang toe heeft."
+
+#: psr-4/HelpDeskAbilities.php:114
+msgid "List folders"
+msgstr "Mappen weergeven"
+
+#: psr-4/HelpDeskAbilities.php:115
+msgid "Returns the folders of a FreeScout mailbox for the user, such as Unassigned, Mine, Assigned, Closed and Spam, with the number of (active) conversations."
+msgstr "Geeft de mappen van een FreeScout-mailbox voor de gebruiker, zoals Niet toegewezen, Mijn, Toegewezen, Gesloten en Spam, met het aantal (actieve) gesprekken."
+
+#: psr-4/HelpDeskAbilities.php:137
+msgid "1 Unassigned, 20 Mine, 25 Starred, 30 Drafts, 40 Assigned, 60 Closed, 80 Spam, 110 Deleted."
+msgstr "1 Niet toegewezen, 20 Mijn, 25 Met ster, 30 Concepten, 40 Toegewezen, 60 Gesloten, 80 Spam, 110 Verwijderd."
+
+#: psr-4/HelpDeskAbilities.php:155
+msgid "List users"
+msgstr "Gebruikers weergeven"
+
+#: psr-4/HelpDeskAbilities.php:156
+msgid "Returns the FreeScout users (agents), for example to assign a conversation."
+msgstr "Geeft de FreeScout-gebruikers (medewerkers), bijvoorbeeld om een gesprek toe te wijzen."
+
+#: psr-4/HelpDeskAbilities.php:164
+msgid "Only the user with this email address."
+msgstr "Alleen de gebruiker met dit e-mailadres."
+
+#: psr-4/HelpDeskAbilities.php:193
+msgid "List tags"
+msgstr "Tags weergeven"
+
+#: psr-4/HelpDeskAbilities.php:194
+msgid "Returns the tags in FreeScout with the number of conversations per tag. Requires the Tags module in FreeScout."
+msgstr "Geeft de tags in FreeScout met het aantal gesprekken per tag. Vereist de module Tags in FreeScout."
+
+#: psr-4/HelpDeskAbilities.php:230
+msgid "List custom fields"
+msgstr "Aangepaste velden weergeven"
+
+#: psr-4/HelpDeskAbilities.php:231
+msgid "Returns the conversation custom fields of a FreeScout mailbox, with the options of dropdown fields. Requires the Custom Fields module in FreeScout."
+msgstr "Geeft de aangepaste velden voor gesprekken van een FreeScout-mailbox, met de opties van keuzelijstvelden. Vereist de module Custom Fields in FreeScout."
+
+#: psr-4/HelpDeskAbilities.php:253
+msgid "singleline, multiline, dropdown, date or number."
+msgstr "singleline, multiline, dropdown, date of number."
+
+#: psr-4/HelpDeskAbilities.php:258
+msgid "Options of a dropdown field. Pass the id as value."
+msgstr "Opties van een keuzelijstveld. Geef de id door als waarde."
+
+#: psr-4/Plugin.php:121
+msgid "Abilities for working with conversations and customers in the FreeScout help desk."
+msgstr "Mogelijkheden voor het werken met gesprekken en klanten in de FreeScout-helpdesk."
+
+#: psr-4/Plugin.php:193
+msgid "Tools for the FreeScout help desk. They act as the FreeScout user with the email address of the logged-in WordPress user, and only see the mailboxes of that user. Use freescout/get-current-user to find out who that is. Tools that change something require the ai input with the exact AI provider and model you run on."
+msgstr "Tools voor de FreeScout-helpdesk. Ze werken als de FreeScout-gebruiker met het e-mailadres van de ingelogde WordPress-gebruiker, en zien alleen de mailboxen van die gebruiker. Gebruik freescout/get-current-user om te zien wie dat is. Tools die iets wijzigen vereisen de ai-invoer met de exacte AI-provider en het exacte AI-model waarop je draait."
+
+#: psr-4/Plugin.php:194
+msgid "Conversations have an id and a number: the number is what users see in FreeScout (#123), the tools need the id. Search by number with freescout/search-conversations. Read a conversation with freescout/get-conversation before replying or changing it, and share its url with the user."
+msgstr "Gesprekken hebben een id en een nummer: het nummer is wat gebruikers in FreeScout zien (#123), de tools hebben de id nodig. Zoek op nummer met freescout/search-conversations. Lees een gesprek met freescout/get-conversation voordat je antwoordt of het wijzigt, en deel de url ervan met de gebruiker."
+
+#: psr-4/Plugin.php:195
+msgid "Replies to customers are saved as drafts that the user reviews and sends in FreeScout. Only send a reply or email a customer when the user explicitly asks for it, sending cannot be undone. Internal notes are never visible to customers."
+msgstr "Antwoorden aan klanten worden opgeslagen als concepten die de gebruiker in FreeScout controleert en verstuurt. Verstuur alleen een antwoord of mail een klant als de gebruiker daar uitdrukkelijk om vraagt, versturen kan niet ongedaan worden gemaakt. Interne notities zijn nooit zichtbaar voor klanten."
+
+#: psr-4/Plugin.php:196
+msgid "Conversations contain personal data of customers. Only use it for the task the user asked for."
+msgstr "Gesprekken bevatten persoonsgegevens van klanten. Gebruik ze alleen voor de taak waar de gebruiker om vroeg."
+
+#: psr-4/Plugin.php:219
+msgid "MCP server with tools for the FreeScout help desk."
+msgstr "MCP-server met tools voor de FreeScout-helpdesk."
