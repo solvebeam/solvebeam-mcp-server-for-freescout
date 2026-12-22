@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-20T19:45:11+00:00\n"
+"POT-Creation-Date: 2026-12-22T18:55:08+00:00\n"
 "Project-Id-Version: SolveBeam MCP Server for FreeScout 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/solvebeam-mcp-server-for-freescout\n"
 "X-Domain: solvebeam-mcp-server-for-freescout\n"
@@ -339,11 +339,11 @@ msgid "Create reply"
 msgstr ""
 
 #: psr-4/ConversationsAbilities.php:277
-msgid "Adds a reply to the customer to a FreeScout conversation, as the FreeScout user of the current user. The reply is saved as a draft that the user can review and send in FreeScout. Only set send to true when the user explicitly asks to send the reply now, because then FreeScout emails it to the customer and that cannot be undone."
+msgid "Adds a reply to the customer to a FreeScout conversation, as the FreeScout user of the current user. The reply is saved as a draft that the user can review and send in FreeScout. FreeScout adds the email signature of the mailbox when it sends the reply, so the text holds only the message itself. Only set send to true when the user explicitly asks to send the reply now, because then FreeScout emails it to the customer and that cannot be undone."
 msgstr ""
 
 #: psr-4/ConversationsAbilities.php:286
-msgid "Text of the reply, plain text. Blank lines separate paragraphs, URLs become links. FreeScout adds the signature of the mailbox."
+msgid "Only the message to the customer, plain text. Blank lines separate paragraphs, URLs become links. When the reply is sent, FreeScout adds the email signature of the mailbox, with the name of the user, and the earlier messages of the conversation. Do not add a signature, name, job title, company or contact details, and do not quote earlier messages. Whether to end with a closing greeting: follow the earlier replies of the user in freescout/get-conversation, which show the text without the signature."
 msgstr ""
 
 #: psr-4/ConversationsAbilities.php:289
@@ -419,7 +419,7 @@ msgid "Creates a FreeScout conversation, as the FreeScout user of the current us
 msgstr ""
 
 #: psr-4/ConversationsAbilities.php:470
-msgid "Text of the first thread, plain text. Blank lines separate paragraphs, URLs become links."
+msgid "Text of the first thread, plain text. Blank lines separate paragraphs, URLs become links. With thread_type message, FreeScout adds the email signature of the mailbox when it sends the email: do not add a signature, name or contact details."
 msgstr ""
 
 #: psr-4/ConversationsAbilities.php:475

@@ -274,7 +274,7 @@ final class ConversationsAbilities {
 			'freescout/create-reply',
 			[
 				'label'               => \__( 'Create reply', 'solvebeam-mcp-server-for-freescout' ),
-				'description'         => \__( 'Adds a reply to the customer to a FreeScout conversation, as the FreeScout user of the current user. The reply is saved as a draft that the user can review and send in FreeScout. Only set send to true when the user explicitly asks to send the reply now, because then FreeScout emails it to the customer and that cannot be undone.', 'solvebeam-mcp-server-for-freescout' ),
+				'description'         => \__( 'Adds a reply to the customer to a FreeScout conversation, as the FreeScout user of the current user. The reply is saved as a draft that the user can review and send in FreeScout. FreeScout adds the email signature of the mailbox when it sends the reply, so the text holds only the message itself. Only set send to true when the user explicitly asks to send the reply now, because then FreeScout emails it to the customer and that cannot be undone.', 'solvebeam-mcp-server-for-freescout' ),
 				'category'            => 'freescout',
 				'input_schema'        => [
 					'type'                 => 'object',
@@ -283,7 +283,7 @@ final class ConversationsAbilities {
 						'conversation_id' => $conversation_id_schema,
 						'text'            => [
 							'type'        => 'string',
-							'description' => \__( 'Text of the reply, plain text. Blank lines separate paragraphs, URLs become links. FreeScout adds the signature of the mailbox.', 'solvebeam-mcp-server-for-freescout' ),
+							'description' => \__( 'Only the message to the customer, plain text. Blank lines separate paragraphs, URLs become links. When the reply is sent, FreeScout adds the email signature of the mailbox, with the name of the user, and the earlier messages of the conversation. Do not add a signature, name, job title, company or contact details, and do not quote earlier messages. Whether to end with a closing greeting: follow the earlier replies of the user in freescout/get-conversation, which show the text without the signature.', 'solvebeam-mcp-server-for-freescout' ),
 							'minLength'   => 1,
 						],
 						'cc'              => \array_merge( $emails_schema, [ 'description' => \__( 'CC email addresses.', 'solvebeam-mcp-server-for-freescout' ) ] ),
@@ -467,7 +467,7 @@ final class ConversationsAbilities {
 						],
 						'text'           => [
 							'type'        => 'string',
-							'description' => \__( 'Text of the first thread, plain text. Blank lines separate paragraphs, URLs become links.', 'solvebeam-mcp-server-for-freescout' ),
+							'description' => \__( 'Text of the first thread, plain text. Blank lines separate paragraphs, URLs become links. With thread_type message, FreeScout adds the email signature of the mailbox when it sends the email: do not add a signature, name or contact details.', 'solvebeam-mcp-server-for-freescout' ),
 							'minLength'   => 1,
 						],
 						'customer_id'    => [

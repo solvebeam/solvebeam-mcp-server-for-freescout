@@ -6,7 +6,7 @@ msgstr ""
 "Language-Team: \n"
 "Last-Translator: \n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-20T19:45:11+00:00\n"
+"PO-Revision-Date: 2026-12-22T18:55:09+00:00\n"
 "POT-Creation-Date: 2026-12-20T18:52:26+00:00\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Project-Id-Version: SolveBeam MCP Server for FreeScout 1.0.0\n"
@@ -339,12 +339,12 @@ msgid "Create reply"
 msgstr "Antwoord aanmaken"
 
 #: psr-4/ConversationsAbilities.php:277
-msgid "Adds a reply to the customer to a FreeScout conversation, as the FreeScout user of the current user. The reply is saved as a draft that the user can review and send in FreeScout. Only set send to true when the user explicitly asks to send the reply now, because then FreeScout emails it to the customer and that cannot be undone."
-msgstr "Voegt een antwoord aan de klant toe aan een FreeScout-gesprek, als de FreeScout-gebruiker van de huidige gebruiker. Het antwoord wordt opgeslagen als concept dat de gebruiker in FreeScout kan controleren en versturen. Zet send alleen op true als de gebruiker uitdrukkelijk vraagt het antwoord nu te versturen, want dan mailt FreeScout het naar de klant en dat kan niet ongedaan worden gemaakt."
+msgid "Adds a reply to the customer to a FreeScout conversation, as the FreeScout user of the current user. The reply is saved as a draft that the user can review and send in FreeScout. FreeScout adds the email signature of the mailbox when it sends the reply, so the text holds only the message itself. Only set send to true when the user explicitly asks to send the reply now, because then FreeScout emails it to the customer and that cannot be undone."
+msgstr "Voegt een antwoord aan de klant toe aan een FreeScout-gesprek, als de FreeScout-gebruiker van de huidige gebruiker. Het antwoord wordt opgeslagen als concept dat de gebruiker in FreeScout kan controleren en versturen. FreeScout voegt de e-mailhandtekening van de mailbox toe bij het versturen, dus de tekst bevat alleen het bericht zelf. Zet send alleen op true als de gebruiker uitdrukkelijk vraagt het antwoord nu te versturen, want dan mailt FreeScout het naar de klant en dat kan niet ongedaan worden gemaakt."
 
 #: psr-4/ConversationsAbilities.php:286
-msgid "Text of the reply, plain text. Blank lines separate paragraphs, URLs become links. FreeScout adds the signature of the mailbox."
-msgstr "Tekst van het antwoord, platte tekst. Lege regels scheiden alinea's, URL's worden links. FreeScout voegt de handtekening van de mailbox toe."
+msgid "Only the message to the customer, plain text. Blank lines separate paragraphs, URLs become links. When the reply is sent, FreeScout adds the email signature of the mailbox, with the name of the user, and the earlier messages of the conversation. Do not add a signature, name, job title, company or contact details, and do not quote earlier messages. Whether to end with a closing greeting: follow the earlier replies of the user in freescout/get-conversation, which show the text without the signature."
+msgstr "Alleen het bericht aan de klant, platte tekst. Lege regels scheiden alinea's, URL's worden links. Bij het versturen voegt FreeScout de e-mailhandtekening van de mailbox toe, met de naam van de gebruiker, en de eerdere berichten van het gesprek. Voeg geen handtekening, naam, functie, bedrijf of contactgegevens toe en citeer geen eerdere berichten. Of de tekst eindigt met een afsluitende groet: volg de eerdere antwoorden van de gebruiker in freescout/get-conversation, die de tekst zonder handtekening tonen."
 
 #: psr-4/ConversationsAbilities.php:289
 msgid "CC email addresses."
@@ -419,8 +419,8 @@ msgid "Creates a FreeScout conversation, as the FreeScout user of the current us
 msgstr "Maakt een FreeScout-gesprek aan, als de FreeScout-gebruiker van de huidige gebruiker. Met thread_type note (standaard) begint het gesprek met een interne notitie, bijvoorbeeld om een telefoongesprek of een taak vast te leggen. Met thread_type customer begint het met een bericht van de klant, zonder dat iemand wordt gemaild. Met thread_type message mailt FreeScout de tekst naar de klant, wat vereist dat send op true staat: alleen als de gebruiker uitdrukkelijk vraagt de klant te mailen."
 
 #: psr-4/ConversationsAbilities.php:470
-msgid "Text of the first thread, plain text. Blank lines separate paragraphs, URLs become links."
-msgstr "Tekst van het eerste bericht, platte tekst. Lege regels scheiden alinea's, URL's worden links."
+msgid "Text of the first thread, plain text. Blank lines separate paragraphs, URLs become links. With thread_type message, FreeScout adds the email signature of the mailbox when it sends the email: do not add a signature, name or contact details."
+msgstr "Tekst van het eerste bericht, platte tekst. Lege regels scheiden alinea's, URL's worden links. Bij thread_type message voegt FreeScout de e-mailhandtekening van de mailbox toe bij het versturen van de e-mail: voeg geen handtekening, naam of contactgegevens toe."
 
 #: psr-4/ConversationsAbilities.php:475
 msgid "Existing customer, see freescout/search-customers. Either customer_id or customer_email is required."
