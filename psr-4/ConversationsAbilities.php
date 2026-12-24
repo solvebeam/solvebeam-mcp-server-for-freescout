@@ -243,7 +243,7 @@ final class ConversationsAbilities {
 			'freescout/create-note',
 			[
 				'label'               => \__( 'Create note', 'solvebeam-mcp-server-for-freescout' ),
-				'description'         => \__( 'Adds an internal note to a FreeScout conversation, as the FreeScout user of the current user. Notes are only visible to agents, never to the customer.', 'solvebeam-mcp-server-for-freescout' ),
+				'description'         => \__( 'Adds an internal note to a FreeScout conversation, as the FreeScout user of the current user. Notes are only visible to agents, never to the customer. The server adds a line with the AI model and provider from the ai input below the note, so the text holds only the note itself.', 'solvebeam-mcp-server-for-freescout' ),
 				'category'            => 'freescout',
 				'input_schema'        => [
 					'type'                 => 'object',
@@ -252,7 +252,7 @@ final class ConversationsAbilities {
 						'conversation_id' => $conversation_id_schema,
 						'text'            => [
 							'type'        => 'string',
-							'description' => \__( 'Text of the note, plain text. Blank lines separate paragraphs, URLs become links.', 'solvebeam-mcp-server-for-freescout' ),
+							'description' => \__( 'Only the note itself, plain text. Blank lines separate paragraphs, URLs become links. The server adds a line like "Via Claude Opus 4.1 (Anthropic)." below the note, from the ai input. Do not add such a line or another AI signature, also when earlier notes in the conversation end with one: the server added those.', 'solvebeam-mcp-server-for-freescout' ),
 							'minLength'   => 1,
 						],
 						'status'          => \array_merge(
@@ -467,7 +467,7 @@ final class ConversationsAbilities {
 						],
 						'text'           => [
 							'type'        => 'string',
-							'description' => \__( 'Text of the first thread, plain text. Blank lines separate paragraphs, URLs become links. With thread_type message, FreeScout adds the email signature of the mailbox when it sends the email: do not add a signature, name or contact details.', 'solvebeam-mcp-server-for-freescout' ),
+							'description' => \__( 'Text of the first thread, plain text. Blank lines separate paragraphs, URLs become links. With thread_type note, the server adds a line with the AI model and provider from the ai input below the note: do not add such a line. With thread_type message, FreeScout adds the email signature of the mailbox when it sends the email: do not add a signature, name or contact details.', 'solvebeam-mcp-server-for-freescout' ),
 							'minLength'   => 1,
 						],
 						'customer_id'    => [

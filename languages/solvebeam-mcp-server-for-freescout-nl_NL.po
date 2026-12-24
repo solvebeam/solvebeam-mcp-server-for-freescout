@@ -312,12 +312,12 @@ msgid "Create note"
 msgstr "Notitie aanmaken"
 
 #: psr-4/ConversationsAbilities.php:246
-msgid "Adds an internal note to a FreeScout conversation, as the FreeScout user of the current user. Notes are only visible to agents, never to the customer."
-msgstr "Voegt een interne notitie toe aan een FreeScout-gesprek, als de FreeScout-gebruiker van de huidige gebruiker. Notities zijn alleen zichtbaar voor medewerkers, nooit voor de klant."
+msgid "Adds an internal note to a FreeScout conversation, as the FreeScout user of the current user. Notes are only visible to agents, never to the customer. The server adds a line with the AI model and provider from the ai input below the note, so the text holds only the note itself."
+msgstr "Voegt een interne notitie toe aan een FreeScout-gesprek, als de FreeScout-gebruiker van de huidige gebruiker. Notities zijn alleen zichtbaar voor medewerkers, nooit voor de klant. De server voegt onder de notitie een regel toe met het AI-model en de AI-provider uit de ai-invoer, dus de tekst bevat alleen de notitie zelf."
 
 #: psr-4/ConversationsAbilities.php:255
-msgid "Text of the note, plain text. Blank lines separate paragraphs, URLs become links."
-msgstr "Tekst van de notitie, platte tekst. Lege regels scheiden alinea's, URL's worden links."
+msgid "Only the note itself, plain text. Blank lines separate paragraphs, URLs become links. The server adds a line like \"Via Claude Opus 4.1 (Anthropic).\" below the note, from the ai input. Do not add such a line or another AI signature, also when earlier notes in the conversation end with one: the server added those."
+msgstr "Alleen de notitie zelf, platte tekst. Lege regels scheiden alinea's, URL's worden links. De server voegt onder de notitie een regel zoals \"Via Claude Opus 4.1 (Anthropic).\" toe, op basis van de ai-invoer. Voeg zelf geen zo'n regel of andere AI-ondertekening toe, ook niet als eerdere notities in het gesprek ermee eindigen: die heeft de server toegevoegd."
 
 #: psr-4/ConversationsAbilities.php:260
 msgid "New status of the conversation, leave out to keep the status."
@@ -419,8 +419,8 @@ msgid "Creates a FreeScout conversation, as the FreeScout user of the current us
 msgstr "Maakt een FreeScout-gesprek aan, als de FreeScout-gebruiker van de huidige gebruiker. Met thread_type note (standaard) begint het gesprek met een interne notitie, bijvoorbeeld om een telefoongesprek of een taak vast te leggen. Met thread_type customer begint het met een bericht van de klant, zonder dat iemand wordt gemaild. Met thread_type message mailt FreeScout de tekst naar de klant, wat vereist dat send op true staat: alleen als de gebruiker uitdrukkelijk vraagt de klant te mailen."
 
 #: psr-4/ConversationsAbilities.php:470
-msgid "Text of the first thread, plain text. Blank lines separate paragraphs, URLs become links. With thread_type message, FreeScout adds the email signature of the mailbox when it sends the email: do not add a signature, name or contact details."
-msgstr "Tekst van het eerste bericht, platte tekst. Lege regels scheiden alinea's, URL's worden links. Bij thread_type message voegt FreeScout de e-mailhandtekening van de mailbox toe bij het versturen van de e-mail: voeg geen handtekening, naam of contactgegevens toe."
+msgid "Text of the first thread, plain text. Blank lines separate paragraphs, URLs become links. With thread_type note, the server adds a line with the AI model and provider from the ai input below the note: do not add such a line. With thread_type message, FreeScout adds the email signature of the mailbox when it sends the email: do not add a signature, name or contact details."
+msgstr "Tekst van het eerste bericht, platte tekst. Lege regels scheiden alinea's, URL's worden links. Bij thread_type note voegt de server onder de notitie een regel toe met het AI-model en de AI-provider uit de ai-invoer: voeg zelf geen zo'n regel toe. Bij thread_type message voegt FreeScout de e-mailhandtekening van de mailbox toe bij het versturen van de e-mail: voeg geen handtekening, naam of contactgegevens toe."
 
 #: psr-4/ConversationsAbilities.php:475
 msgid "Existing customer, see freescout/search-customers. Either customer_id or customer_email is required."
