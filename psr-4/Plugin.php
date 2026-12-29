@@ -13,11 +13,9 @@ declare(strict_types=1);
 namespace SolveBeam\FreeScoutMcpServer;
 
 use WP\MCP\Core\McpAdapter;
-use WP\MCP\Core\McpServer;
 use WP\MCP\Infrastructure\ErrorHandling\ErrorLogMcpErrorHandler;
 use WP\MCP\Infrastructure\Observability\NullMcpObservabilityHandler;
 use WP\MCP\Transport\HttpTransport;
-use WP\McpSchema\Common\Protocol\DTO\InitializeResult;
 
 /**
  * Plugin class
@@ -52,7 +50,6 @@ final class Plugin {
 		\add_action( 'mcp_adapter_init', $this->register_mcp_server( ... ) );
 
 		\add_filter( 'user_has_cap', $this->user_has_cap( ... ), 10, 2 );
-		\add_filter( 'mcp_adapter_initialize_response', $this->mcp_initialize_response( ... ), 10, 2 );
 
 		( new ConversationsAbilities() )->setup();
 		( new CustomersAbilities() )->setup();
@@ -172,23 +169,12 @@ final class Plugin {
 	}
 
 	/**
-	 * Add instructions for AI assistants to the initialize response of the MCP server.
+	 * Get the instructions for AI assistants.
 	 *
-	 * The MCP Adapter uses the server description as instructions, which
-	 * should stay short because it is also shown to users.
-	 *
-	 * @param mixed $result Initialize result.
-	 * @param mixed $server MCP server.
-	 * @return mixed
+	 * @return string
 	 */
-	private function mcp_initialize_response( mixed $result, mixed $server ): mixed {
-		if ( ! $result instanceof InitializeResult || ! $server instanceof McpServer || 'solvebeam-mcp-server-for-freescout' !== $server->get_server_id() ) {
-			return $result;
-		}
-
-		$data = $result->toArray();
-
-		$data['instructions'] = \implode(
+	private function get_instructions(): string {
+		return \implode(
 			"\n\n",
 			[
 				\__( 'Tools for the FreeScout help desk. They act as the FreeScout user with the email address of the logged-in WordPress user, and only see the mailboxes of that user. Use freescout/get-current-user to find out who that is. Tools that change something require the ai input with the exact AI provider and model you run on.', 'solvebeam-mcp-server-for-freescout' ),
@@ -197,8 +183,6 @@ final class Plugin {
 				\__( 'Conversations contain personal data of customers. Only use it for the task the user asked for.', 'solvebeam-mcp-server-for-freescout' ),
 			]
 		);
-
-		return InitializeResult::fromArray( $data );
 	}
 
 	/**
@@ -217,7 +201,8 @@ final class Plugin {
 			server_route_namespace: 'solvebeam-mcp-server-for-freescout/v1',
 			server_route: 'mcp',
 			server_name: \__( 'SolveBeam MCP Server for FreeScout', 'solvebeam-mcp-server-for-freescout' ),
-			server_description: \__( 'MCP server with tools for the FreeScout help desk.', 'solvebeam-mcp-server-for-freescout' ),
+			// The MCP Adapter sends the description to AI assistants as instructions.
+			server_description: $this->get_instructions(),
 			server_version: '1.0.0',
 			mcp_transports: [ HttpTransport::class ],
 			error_handler: ErrorLogMcpErrorHandler::class,

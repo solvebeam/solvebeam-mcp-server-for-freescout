@@ -124,7 +124,7 @@ Uninstalling the plugin removes the table and the settings.
 - `freescout/create-conversation` with `thread_type: message` emails the customer, so it requires `send: true` as well. The default `thread_type` is `note`.
 - Text from the AI assistant is plain text: it is escaped and converted to paragraphs and links, so it cannot inject HTML into emails.
 - Thread bodies are returned as plain text, which keeps the output small.
-- The MCP `initialize` response contains instructions about drafts, conversation IDs versus numbers and personal data.
+- The MCP server sends instructions to AI assistants about drafts, conversation IDs versus numbers and personal data.
 
 ### STDIO (WP-CLI)
 

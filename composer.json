@@ -39,7 +39,7 @@
 		"php": "^8.3",
 		"automattic/jetpack-autoloader": "^5.0 || ^6.0",
 		"composer/installers": "^2.3",
-		"wordpress/mcp-adapter": "^0.6.1"
+		"wordpress/mcp-adapter": "^0.7.4"
 	},
 	"require-dev": {
 		"deployer/deployer": "^7.5",

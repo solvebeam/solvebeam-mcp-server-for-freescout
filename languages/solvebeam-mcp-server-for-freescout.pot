@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-22T18:55:08+00:00\n"
+"POT-Creation-Date: 2026-12-29T19:35:34+00:00\n"
 "Project-Id-Version: SolveBeam MCP Server for FreeScout 1.0.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/solvebeam-mcp-server-for-freescout\n"
 "X-Domain: solvebeam-mcp-server-for-freescout\n"
@@ -17,7 +17,7 @@ msgstr ""
 #. Plugin Name of the plugin
 #: solvebeam-mcp-server-for-freescout.php:11
 #: psr-4/AdminPage.php:60
-#: psr-4/Plugin.php:219
+#: psr-4/Plugin.php:203
 msgid "SolveBeam MCP Server for FreeScout"
 msgstr ""
 
@@ -43,7 +43,7 @@ msgid "FreeScout MCP Server"
 msgstr ""
 
 #: psr-4/AdminPage.php:96
-#: psr-4/Plugin.php:121
+#: psr-4/Plugin.php:118
 #: psr-4/UserProfile.php:71
 msgid "FreeScout"
 msgstr ""
@@ -654,28 +654,24 @@ msgstr ""
 msgid "Options of a dropdown field. Pass the id as value."
 msgstr ""
 
-#: psr-4/Plugin.php:122
+#: psr-4/Plugin.php:119
 msgid "Abilities for working with conversations and customers in the FreeScout help desk."
 msgstr ""
 
-#: psr-4/Plugin.php:194
+#: psr-4/Plugin.php:180
 msgid "Tools for the FreeScout help desk. They act as the FreeScout user with the email address of the logged-in WordPress user, and only see the mailboxes of that user. Use freescout/get-current-user to find out who that is. Tools that change something require the ai input with the exact AI provider and model you run on."
 msgstr ""
 
-#: psr-4/Plugin.php:195
+#: psr-4/Plugin.php:181
 msgid "Conversations have an id and a number: the number is what users see in FreeScout (#123), the tools need the id. Search by number with freescout/search-conversations. Read a conversation with freescout/get-conversation before replying or changing it, and share its url with the user."
 msgstr ""
 
-#: psr-4/Plugin.php:196
+#: psr-4/Plugin.php:182
 msgid "Replies to customers are saved as drafts that the user reviews and sends in FreeScout. Only send a reply or email a customer when the user explicitly asks for it, sending cannot be undone. Internal notes are never visible to customers."
 msgstr ""
 
-#: psr-4/Plugin.php:197
+#: psr-4/Plugin.php:183
 msgid "Conversations contain personal data of customers. Only use it for the task the user asked for."
-msgstr ""
-
-#: psr-4/Plugin.php:220
-msgid "MCP server with tools for the FreeScout help desk."
 msgstr ""
 
 #: psr-4/UserProfile.php:76
